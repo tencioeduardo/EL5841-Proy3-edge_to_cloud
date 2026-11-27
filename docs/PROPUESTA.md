@@ -635,7 +635,6 @@ EL5841-Proy3-edge_to_cloud/
 ├── docs/
 │   ├── PROPUESTA.md         E1: este documento
 │   ├── diagramas/           fuentes editables de los diagramas
-│   ├── presentacion/        exposición del E1
 │   └── BITACORA.md          registro de actividades
 ├── mediciones/
 │   ├── datos/               registros .csv de las pruebas
@@ -651,7 +650,7 @@ Ambos integrantes revisan el firmware completo para la defensa oral.
 | --- | --- | --- |
 | E1 (23–28 nov.) | Montaje en protoboard y prueba P-00 | Firmware y hardware |
 | | Propuesta, diagramas SysML y prototipo del panel | ThingsBoard y documentación |
-| | Exposición y repositorio | Ambos |
+| | Repositorio y documentación | Ambos |
 | E2 (30 nov.–5 dic.) | Tareas A, B y C con colas y mutex; telemetría; RPC; alarma de suelo crítico; reconexión | Firmware y hardware |
 | | Tareas D y E; retroalimentación con LDR | Firmware y hardware |
 | | Widgets RPC, tres alarmas y exportación de configuraciones | ThingsBoard y documentación |

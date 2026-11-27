@@ -74,7 +74,6 @@ EL5841-Proy3-edge_to_cloud/
 ├── docs/
 │   ├── PROPUESTA.md         E1: propuesta y diseño de arquitectura
 │   ├── diagramas/           Fuentes editables de los diagramas
-│   ├── presentacion/        Exposición del E1
 │   └── BITACORA.md          Registro de actividades
 ├── mediciones/
 │   ├── datos/               Registros .csv de las pruebas
@@ -112,7 +111,7 @@ Con el sistema publicando, desconecte el AP durante 30 s. La tarea A mantiene su
 
 | Entregable | Fecha | Ubicación |
 | --- | --- | --- |
-| E1: Propuesta y diseño de arquitectura | 23–28 nov. | [`docs/PROPUESTA.md`](docs/PROPUESTA.md), [`docs/presentacion/`](docs/presentacion/) |
+| E1: Propuesta y diseño de arquitectura | 23–28 nov. | [`docs/PROPUESTA.md`](docs/PROPUESTA.md) |
 | E2: Demostración técnica | 30 nov.–5 dic. | [`firmware/`](firmware/), [`thingsboard/`](thingsboard/), [`mediciones/`](mediciones/) |
 | E3: Artículo IEEE | 7–10 dic. | [`articulo/`](articulo/) |
 
