@@ -55,7 +55,7 @@ Alarmas configuradas en el *Device Profile*: suelo crítico, estrés térmico, f
 | LED integrado | Estado de red | GPIO8 |
 | DHT22 | Temperatura y humedad del aire | GPIO10 |
 
-No se conectan cargas a GPIO2, GPIO8 ni GPIO9 (pines de arranque), ni se usa el pin 21.
+No se conectan cargas externas a GPIO2, GPIO8 ni GPIO9 (pines de arranque); GPIO8 solo maneja el LED integrado de la placa. El pin 21 del conector no se suelda o se retira, porque queda junto al cristal y puede afectar el Wi-Fi.
 
 ### Software
 * Arduino IDE 2.x o `arduino-cli`, con el núcleo **esp32** de Espressif.
@@ -83,6 +83,8 @@ EL5841-Proy3-edge_to_cloud/
 
 ## 5. Configuración y ejecución
 
+> **Estado:** el firmware (`riego_iot.ino`) y los archivos exportados de ThingsBoard se agregan en el E2. Por ahora el repositorio contiene la propuesta y la plantilla de credenciales.
+
 ### A. Credenciales
 Copie la plantilla y complete los datos de la red y del dispositivo de ThingsBoard. `secrets.h` está en `.gitignore` y no se sube al repositorio.
 
@@ -103,6 +105,8 @@ arduino-cli monitor -p /dev/ttyACM0 -c baudrate=115200
 1. Cree un dispositivo y copie su *access token* en `secrets.h`.
 2. Importe los archivos de `thingsboard/` (*device profile*, *rule chain* y *dashboard*).
 3. Asigne el dispositivo al *device profile* importado.
+4. En los atributos de servidor del dispositivo, agregue `inactivityTimeout` = `60000` (ms) para la alarma de nodo sin conexión.
+5. Durante el desarrollo publique cada 5 s y no deje la placa encendida sin supervisión: el plan gratuito admite 1 millón de puntos al mes.
 
 ### D. Prueba de resiliencia
 Con el sistema publicando, desconecte el AP durante 30 s. La tarea A mantiene su periodo, la bomba sigue respondiendo y, al volver la red, el dispositivo se reconecta y envía las muestras respaldadas con su marca de tiempo.
@@ -131,3 +135,4 @@ De acuerdo con la normativa del curso, se declara el uso de herramientas de Inte
   * Elaboración de una guía técnica de conceptos: FreeRTOS, sincronización, MQTT, ThingsBoard y tolerancia a fallos.
   * Redacción y estructuración de la propuesta del E1 y elaboración de sus diagramas en Mermaid: casos de uso, secuencia, BDD, IBD, arquitectura FreeRTOS, máquina de estados y prototipo del dashboard.
   * Estructura del repositorio y redacción de este README.
+  * Revisión técnica del repositorio: análisis de planificabilidad por tiempo de respuesta, presupuesto de la cuota de ThingsBoard, tamaño del buffer MQTT, reenvío de muestras al detectar cortes y efecto de las escrituras en flash sobre la tarea crítica.
