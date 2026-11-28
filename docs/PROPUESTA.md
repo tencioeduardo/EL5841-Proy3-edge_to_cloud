@@ -204,7 +204,7 @@ sequenceDiagram
 
 ### 5.1 Plataforma: ESP32-C3 Super Mini
 
-La ESP32-C3 pertenece a la familia ESP32 y usa el mismo FreeRTOS de ESP-IDF, la misma API de tareas, colas y mutex, y las mismas bibliotecas Wi-Fi y MQTT que la ESP32 clásica. Tiene un solo núcleo, así que la pila de red y las tareas de la aplicación comparten el procesador. Por eso el determinismo de la tarea A depende únicamente de las prioridades del planificador, que es el mecanismo que evalúa el proyecto ([sección 7.5](#75-efecto-del-núcleo-único)).
+La ESP32-C3 pertenece a la familia ESP32 y usa el mismo FreeRTOS de ESP-IDF, la misma API de tareas, colas y mutex, y las mismas bibliotecas Wi-Fi y MQTT que la ESP32 clásica. El instructivo indica una ESP32 de doble núcleo Xtensa LX6; la diferencia principal de la C3 es que tiene un solo núcleo, así que la pila de red y las tareas de la aplicación comparten el procesador. Por eso el determinismo de la tarea A depende únicamente de las prioridades del planificador, que es el mecanismo que evalúa el proyecto ([sección 7.5](#75-efecto-del-núcleo-único)).
 
 | Característica | ESP32-C3 Super Mini | Consecuencia en el diseño |
 | --- | --- | --- |
@@ -212,7 +212,7 @@ La ESP32-C3 pertenece a la familia ESP32 y usa el mismo FreeRTOS de ESP-IDF, la 
 | Memoria | ~400 KB de SRAM, 4 MB de flash | Suficiente para 5 tareas, colas y respaldo de 120 muestras |
 | Conectividad | Wi-Fi 802.11 b/g/n (2,4 GHz), BLE 5 | La red de la demostración debe ser de 2,4 GHz |
 | RTOS | FreeRTOS de ESP-IDF, tick de 1 ms | Pilas indicadas en bytes |
-| E/S | 11 GPIO; ADC1 en GPIO0–4; el ADC2 no funciona con Wi-Fi | Entradas analógicas en GPIO0 y GPIO1 |
+| E/S | 11 GPIO; ADC1 en GPIO0–4; el ADC2 no funciona con Wi-Fi; con la atenuación máxima el ADC mide hasta unos 2,5 V | Entradas analógicas en GPIO0 y GPIO1; extremos del potenciómetro calibrados con `analogReadMilliVolts()` |
 | Pines especiales | GPIO2, 8 y 9 de arranque; LED en GPIO8 (activo en bajo); botón BOOT en GPIO9 | Sin cargas externas en esos pines; GPIO8 indica el estado de red |
 | USB | USB-Serial/JTAG nativo | Opción "USB CDC On Boot" activa |
 | Lógica | 3,3 V | Sensores alimentados a 3,3 V |
@@ -491,15 +491,27 @@ flowchart LR
 - **D (2):** solo trabaja sin red y no tiene plazo estricto.
 - **C (1):** la más lenta e impredecible; con la menor prioridad, sus esperas no afectan a las demás.
 
-Utilización en el peor caso:
+Las prioridades se asignan por criticidad y no por periodo: A tiene el periodo más largo y la prioridad más alta. Por eso no aplica la cota de Liu y Layland, que supone prioridades *rate monotonic* (menor periodo, mayor prioridad). La planificabilidad se verifica con el análisis de tiempo de respuesta, válido para cualquier asignación de prioridades fijas:
 
-$$U \approx \frac{6}{1000}+\frac{1}{100}+\frac{20}{100} \approx 0{,}22$$
+$$R_i = C_i + \sum_{j \in hp(i)} \left\lceil \frac{R_i}{T_j} \right\rceil C_j$$
 
-por debajo de la cota de Liu y Layland para cinco tareas, $5(2^{1/5}-1)\approx 0{,}74$. El conjunto es planificable con prioridades fijas.
+donde $C_i$ es el WCET estimado, $T_j$ el periodo (o tiempo mínimo entre activaciones) y $hp(i)$ las tareas de mayor prioridad que $i$.
+
+| Tarea | $C$ (ms) | $T = D$ (ms) | $R$ (ms) | ¿$R \le D$? |
+| --- | --- | --- | --- | --- |
+| A · Sensores | 6 | 1000 | 6 | Sí |
+| B · Control | 1 | 100 | 7 | Sí |
+| E · Botón | 0,1 | 200 (antirrebote) | 7,1 | Sí |
+| D · Respaldo | 0,1 | 1000 | 7,2 | Sí |
+| C · Comunicación | 20 | 100 | 27,2 | Sí |
+
+La utilización total es $U \approx 6/1000 + 1/100 + 0{,}1/200 + 0{,}1/1000 + 20/100 \approx 0{,}22$. El análisis no incluye las tareas internas de Wi-Fi y TCP/IP, que tienen mayor prioridad; su efecto se mide en las pruebas P-01 y P-06 ([sección 7.5](#75-efecto-del-núcleo-único)).
 
 ### 7.5 Efecto del núcleo único
 
 Las tareas internas de Wi-Fi y TCP/IP corren en el mismo núcleo con prioridad mayor que la de la aplicación y pueden retrasar brevemente a la tarea A. Se estima un efecto de décimas de milisegundo, inferior al límite de 5 ms del RNF-01. Se medirá en las pruebas P-01 y P-06.
+
+Las escrituras en la flash (NVS) también afectan a A: mientras se escribe, la caché de la flash se desactiva y, con un solo núcleo, ninguna tarea puede ejecutarse. Como el deslizador de ThingsBoard puede enviar varios `setUmbral` seguidos mientras se arrastra, B guarda el umbral en NVS solo cuando lleva 3 s sin cambiar.
 
 ## 8. Comunicación y tolerancia a fallos de red
 
@@ -521,12 +533,13 @@ stateDiagram-v2
 ```
 
 1. C avanza un paso de la máquina de estados en cada ciclo de 100 ms; no hay bucles `while(!connected)`.
-2. `WiFi.begin()` se llama una vez con `WiFi.setAutoReconnect(true)`; el controlador Wi-Fi reconecta solo y C consulta `WiFi.status()`.
-3. Con Wi-Fi y sin MQTT, C intenta `connect()` cada 5 s con `setSocketTimeout(2)`; cada intento espera como máximo 2 s y solo detiene a C. Al conectar, se suscribe a RPC y envía el respaldo.
+2. `WiFi.begin()` se llama una vez con `WiFi.setAutoReconnect(true)`; el controlador Wi-Fi reconecta solo y C consulta `WiFi.status()`. Como respaldo, si pasan más de 15 s sin Wi-Fi, C llama una vez a `WiFi.disconnect()` y `WiFi.begin()`, ambas sin espera.
+3. Con Wi-Fi y sin MQTT, C intenta `connect()` cada 5 s con `setSocketTimeout(2)`. La dirección IP del servidor se resuelve una vez y se reutiliza, para que la consulta DNS no alargue cada intento. Cada intento solo detiene a C; su duración real se mide en P-06 contra el límite de 3 s del RNF-05. Al conectar, C se suscribe a RPC y envía el respaldo.
 4. A envía a las colas sin espera (`xQueueSend(..., 0)`). `qTelemetria` absorbe el peor bloqueo de C.
 5. Sin conexión, C envía las muestras a D, que las guarda en un buffer circular de 120 posiciones (2 min a 1 Hz). Si se llena, se reemplaza la muestra más antigua y se cuenta la pérdida.
-6. Al reconectar, C envía el respaldo en lotes de 10 muestras con formato `[{"ts":...,"values":{...}}]` y un buffer MQTT de 1024 B.
-7. La hora se obtiene por NTP al conectar; sin hora válida, las muestras se publican sin `ts`.
+6. Entre el corte real y su detección pasan algunos segundos en los que `publish()` puede devolver éxito sin que los datos lleguen. Por eso C conserva una copia de las últimas 15 muestras publicadas y, al detectar la caída, las pasa a D junto con las nuevas. ThingsBoard guarda un valor por clave y marca de tiempo, así que una muestra reenviada sobrescribe a la original en vez de duplicarse (se verifica en P-06).
+7. Al reconectar, C envía el respaldo en lotes de hasta 10 muestras con formato `[{"ts":...,"values":{...}}]`. El buffer de PubSubClient se amplía con `mqtt.setBufferSize(4096)`, porque cada muestra con marca de tiempo ocupa entre 120 y 190 B y un lote de 10 no cabe en 1024 B.
+8. La hora se obtiene por NTP al conectar. Una vez sincronizada, todas las publicaciones llevan `ts`, incluidas las normales; sin hora válida, las muestras se publican sin `ts`.
 
 **Comportamiento esperado al desconectar el enrutador 30 s:** la tarea A mantiene su periodo, la bomba responde al potenciómetro y al botón, la conexión vuelve sola en 15 s o menos desde que regresa el AP y la gráfica de ThingsBoard no presenta huecos.
 
@@ -534,23 +547,24 @@ stateDiagram-v2
 
 ### 9.1 Telemetría
 
-Tópico `v1/devices/me/telemetry`; usuario MQTT = *access token* del dispositivo.
+Usuario MQTT = *access token* del dispositivo. Los datos se separan según qué tan seguido cambian, para no agotar la cuota del plan gratuito: 1 millón de puntos al mes, donde cada par clave-valor cuenta como un punto [5]. Con las diez claves en cada mensaje a 1 s se gastarían unos 864 000 puntos por día.
 
-| Clave | Tipo | Unidad | Origen |
-| --- | --- | --- | --- |
-| `humedadSuelo` | entero | % | Tarea A (potenciómetro) |
-| `temperatura`, `humedadAire` | real | °C, % | Tarea A (DHT22) |
-| `bomba`, `bombaReal` | booleano | — | Orden de B y lectura de la LDR |
-| `fallaBomba` | booleano | — | Detector de B |
-| `modo`, `umbral` | texto, entero | —, % | Configuración de B |
-| `rssi`, `pendientes` | entero | dBm, muestras | Tarea C y buffer de D |
+| Clave | Tipo | Unidad | Origen | Envío |
+| --- | --- | --- | --- | --- |
+| `humedadSuelo` | entero | % | Tarea A (potenciómetro) | Telemetría periódica |
+| `temperatura`, `humedadAire` | real | °C, % | Tarea A (DHT22) | Telemetría periódica |
+| `bomba`, `bombaReal` | booleano | — | Orden de B y lectura de la LDR | Telemetría al cambiar y cada 60 s |
+| `fallaBomba` | booleano | — | Detector de B | Telemetría al cambiar y cada 60 s |
+| `modo`, `umbral` | texto, entero | —, % | Configuración de B | Atributo de cliente al cambiar |
+| `rssi`, `pendientes` | entero | dBm, muestras | Tarea C y buffer de D | Atributo de cliente cada 60 s |
+
+La telemetría se publica en `v1/devices/me/telemetry` y los atributos en `v1/devices/me/attributes`.
 
 ```json
-{"humedadSuelo":42,"temperatura":27.4,"humedadAire":71.0,"bomba":false,"bombaReal":false,
- "fallaBomba":false,"modo":"auto","umbral":35,"rssi":-61,"pendientes":0}
+{"ts":1764316800000,"values":{"humedadSuelo":42,"temperatura":27.4,"humedadAire":71.0}}
 ```
 
-El periodo de publicación es configurable: 1 s en la demostración y 5 s durante el desarrollo, para no agotar la cuota del plan gratuito (cerca de un millón de datos al mes [5]).
+El periodo de publicación es configurable: 5 s durante el desarrollo (unos 52 000 puntos por día) y 1 s solo en la demostración y en las mediciones (unos 260 000 puntos por día). La placa no se deja publicando sin supervisión.
 
 ### 9.2 Comandos RPC
 
@@ -560,7 +574,7 @@ Las solicitudes llegan a `v1/devices/me/rpc/request/+` y se responden en `v1/dev
 | --- | --- | --- | --- | --- |
 | `setBomba` | booleano | Interruptor | Modo manual y bomba encendida o apagada | `{"bomba":true}` |
 | `setModo` | `auto` / `manual` | Selector | Cambia el modo de control | `{"modo":"auto"}` |
-| `setUmbral` | entero 5–90 | Deslizador | Cambia el umbral y lo guarda en NVS | `{"umbral":40}` |
+| `setUmbral` | entero 5–90 | Deslizador | Cambia el umbral y lo guarda en NVS tras 3 s sin cambios | `{"umbral":40}` |
 | `getEstado` | — | Inicialización de widgets | Devuelve el estado actual | bomba, modo, umbral |
 
 ### 9.3 Alarmas
@@ -572,7 +586,9 @@ Las reglas se definen en el *Device Profile* y las evalúa el nodo correspondien
 | Suelo crítico | `humedadSuelo < 20` | `humedadSuelo > 30` | Crítica |
 | Estrés térmico | `temperatura > tempMax` durante 10 s (`tempMax` configurable; 30 °C en la demostración) | `temperatura < tempMax - 2` | Mayor |
 | Falla de actuador | `fallaBomba == true` | `fallaBomba == false` | Crítica |
-| Nodo sin conexión | Dispositivo inactivo | Dispositivo activo | Advertencia |
+| Nodo sin conexión | Dispositivo inactivo (`inactivityTimeout` = 60 s) | Dispositivo activo | Advertencia |
+
+ThingsBoard marca un dispositivo como inactivo tras 10 min sin datos por defecto y lo revisa cada 60 s. Por eso se fija el atributo de servidor `inactivityTimeout` en 60 000 ms. Aun así, esta alarma no aparece durante el corte de 30 s de la demostración; se prueba con un corte más largo (P-07).
 
 ### 9.4 Prototipo del dashboard
 
@@ -617,9 +633,10 @@ Variables críticas: humedad del suelo (decide el riego), estado real de la bomb
 
 | Riesgo | Prob. | Impacto | Mitigación |
 | --- | --- | --- | --- |
-| Antena débil en algunas revisiones de la Super Mini [7] | Media | Alto | Prueba P-00; `WiFi.setTxPower(WIFI_POWER_8_5dBm)`; pin 21 sin conectar; si persiste, ESP32 DevKit V1 con el mismo firmware |
+| Antena débil en algunas revisiones de la Super Mini [7] | Media | Alto | Prueba P-00; `WiFi.setTxPower(WIFI_POWER_8_5dBm)` después de `WiFi.begin()`; no soldar o retirar el pin 21 del conector, que queda junto al cristal; si persiste, ESP32 DevKit V1 con el mismo firmware |
 | Red del laboratorio con puerto 1883 bloqueado o portal cautivo | Media | Alto | Prueba P-09; hotspot de 2,4 GHz |
-| Cuota del plan gratuito de ThingsBoard | Baja | Medio | Publicación cada 5 s durante el desarrollo |
+| Cuota del plan gratuito de ThingsBoard (1 M puntos/mes) | Media | Alto | Tres variables periódicas, estados al cambiar y configuración como atributos ([sección 9.1](#91-telemetría)); 5 s durante el desarrollo; no dejar la placa publicando sin supervisión |
+| Falsas fallas de la bomba por la luz ambiente sobre la LDR | Media | Medio | Cubrir el LED y la LDR con un tubo opaco y calibrar el umbral de la LDR en el laboratorio |
 | Retraso de A por la pila Wi-Fi (núcleo único) | Baja | Medio | A con la prioridad más alta; medición en P-01 y P-06 |
 | Lectura inválida del DHT22 | Media | Bajo | Marcar la muestra y conservar el último valor válido |
 | Plazo de una semana para E2 | Alta | Alto | Primero A, B, C, RPC, una alarma y reconexión; luego D, E y métricas |
@@ -663,7 +680,7 @@ Ambos integrantes revisan el firmware completo para la defensa oral.
 
 | Requisito | Respuesta de la propuesta | Sección |
 | --- | --- | --- |
-| Plataforma de la familia ESP32 con FreeRTOS | ESP32-C3 con FreeRTOS de ESP-IDF | 5.1 |
+| Plataforma ESP32 con FreeRTOS (el instructivo indica doble núcleo Xtensa LX6) | ESP32-C3 de un solo núcleo RISC-V, con el mismo FreeRTOS de ESP-IDF; el efecto del núcleo único se analiza y se mide. Cambio a confirmar con el profesor | 5.1, 7.5 |
 | Dos variables físicas | Humedad del suelo y temperatura/humedad del aire | 5.2 |
 | Actuador con retroalimentación de estado | Bomba con verificación por LDR | 5.2 |
 | Cinco tareas con prioridades diferenciadas | A–E con prioridades 5 a 1 | 7.1 |
@@ -672,7 +689,7 @@ Ambos integrantes revisan el firmware completo para la defensa oral.
 | Cola de A a C | `qTelemetria` | 7.2 |
 | Mutex o semáforos sin carreras ni inversión de prioridades | Tres mutex con herencia de prioridad, orden de bloqueo y semáforo de ISR | 7.2 |
 | Reconexión asíncrona sin `while(!connected)` | Máquina de estados en C | 8.2 |
-| MQTT con JSON y telemetría periódica | Diez variables, periodo configurable | 9.1 |
+| MQTT con JSON y telemetría periódica | Tres variables periódicas, estados al cambiar y atributos de configuración; periodo configurable | 9.1 |
 | RPC desde un widget | `setBomba`, `setModo`, `setUmbral` | 9.2 |
 | Regla de alarma | Cuatro reglas en el *Device Profile* | 9.3 |
 | Resiliencia ante 30 s sin red | Prioridades, colas sin espera y respaldo | 8.2, 10 |
