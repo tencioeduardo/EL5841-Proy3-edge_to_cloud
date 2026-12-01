@@ -1,0 +1,7 @@
+# Para la extensión Wokwi de VS Code (opcional).
+# Compile antes con:
+#   arduino-cli compile --fqbn esp32:esp32:esp32c3 --output-dir build ../../firmware/riego_iot
+[wokwi]
+version = 1
+firmware = 'build/riego_iot.ino.merged.bin'
+elf = 'build/riego_iot.ino.elf'

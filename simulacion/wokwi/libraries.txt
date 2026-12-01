@@ -1,0 +1,4 @@
+# Bibliotecas que Wokwi instala para compilar el sketch
+PubSubClient
+DHT sensor library
+Adafruit Unified Sensor
