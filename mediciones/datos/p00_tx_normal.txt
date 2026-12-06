@@ -1,0 +1,377 @@
+ (reducida 8,5 dBm)
+
+#           ap (escríbalo al volver a encender el AP) | resumen | reset
+
+[   10.1 s] intento fallido: 36 otro
+[   12.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   12.5 s] intento fallido: 36 otro
+[   15.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   15.0 s] intento fallido: 36 otro
+[   17.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   17.4 s] intento fallido: 36 otro
+[   19.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   19.8 s] intento fallido: 36 otro
+[   22.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   22.2 s] intento fallido: 36 otro
+[   22.7 s] reintento manual de conexión
+[   22.7 s] intento fallido: 36 otro
+[   25.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   25.2 s] intento fallido: 36 otro
+[   27.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   27.6 s] intento fallido: 36 otro
+[   30.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   30.0 s] intento fallido: 36 otro
+[   32.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   32.4 s] intento fallido: 36 otro
+[   34.9 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   34.9 s] intento fallido: 36 otro
+[   37.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   37.3 s] intento fallido: 36 otro
+[   37.8 s] reintento manual de conexión
+[   37.8 s] intento fallido: 36 otro
+[   40.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   40.2 s] intento fallido: 36 otro
+[   42.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   42.6 s] intento fallido: 36 otro
+[   45.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   45.0 s] intento fallido: 36 otro
+[   47.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   47.5 s] intento fallido: 36 otro
+[   49.9 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   49.9 s] intento fallido: 36 otro
+[   52.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   52.3 s] intento fallido: 36 otro
+[   52.8 s] reintento manual de conexión
+[   52.8 s] intento fallido: 36 otro
+[   55.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   55.2 s] intento fallido: 36 otro
+[   57.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   57.6 s] intento fallido: 36 otro
+[   60.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   60.0 s] intento fallido: 36 otro
+[   62.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   62.5 s] intento fallido: 36 otro
+[   64.9 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   64.9 s] intento fallido: 36 otro
+[   67.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   67.3 s] intento fallido: 36 otro
+[   67.8 s] reintento manual de conexión
+[   67.8 s] intento fallido: 36 otro
+[   70.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   70.2 s] intento fallido: 36 otro
+[   72.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   72.6 s] intento fallido: 36 otro
+[   75.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   75.1 s] intento fallido: 36 otro
+[   77.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   77.5 s] intento fallido: 36 otro
+[   79.9 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   79.9 s] intento fallido: 36 otro
+[   82.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   82.3 s] intento fallido: 36 otro
+[   82.8 s] reintento manual de conexión
+[   82.8 s] intento fallido: 36 otro
+[   85.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   85.2 s] intento fallido: 36 otro
+[   87.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   87.7 s] intento fallido: 36 otro
+[   90.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   90.1 s] intento fallido: 36 otro
+[   92.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   92.5 s] intento fallido: 36 otro
+[   94.9 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   94.9 s] intento fallido: 36 otro
+[   97.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[   97.4 s] intento fallido: 36 otro
+[   97.8 s] reintento manual de conexión
+[   97.8 s] intento fallido: 36 otro
+[  100.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  100.3 s] intento fallido: 36 otro
+[  102.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  102.7 s] intento fallido: 36 otro
+[  105.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  105.1 s] intento fallido: 36 otro
+[  107.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  107.5 s] intento fallido: 36 otro
+[  110.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  110.0 s] intento fallido: 36 otro
+[  112.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  112.4 s] intento fallido: 36 otro
+[  112.9 s] reintento manual de conexión
+[  112.9 s] intento fallido: 36 otro
+[  115.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  115.3 s] intento fallido: 36 otro
+[  117.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  117.7 s] intento fallido: 36 otro
+[  120.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  120.1 s] intento fallido: 36 otro
+[  122.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  122.6 s] intento fallido: 36 otro
+[  125.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  125.0 s] intento fallido: 36 otro
+[  127.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  127.4 s] intento fallido: 36 otro
+[  127.9 s] reintento manual de conexión
+[  127.9 s] intento fallido: 36 otro
+[  130.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  130.3 s] intento fallido: 36 otro
+[  132.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  132.7 s] intento fallido: 36 otro
+[  135.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  135.1 s] intento fallido: 36 otro
+[  137.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  137.6 s] intento fallido: 36 otro
+[  140.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  140.0 s] intento fallido: 36 otro
+[  142.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  142.4 s] intento fallido: 36 otro
+[  142.9 s] reintento manual de conexión
+[  142.9 s] intento fallido: 36 otro
+[  145.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  145.3 s] intento fallido: 36 otro
+[  147.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  147.7 s] intento fallido: 36 otro
+[  150.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  150.2 s] intento fallido: 36 otro
+[  152.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  152.6 s] intento fallido: 36 otro
+[  155.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  155.0 s] intento fallido: 36 otro
+[  157.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  157.4 s] intento fallido: 36 otro
+[  157.9 s] reintento manual de conexión
+[  157.9 s] intento fallido: 36 otro
+[  160.3 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  160.3 s] intento fallido: 36 otro
+[  162.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  162.8 s] intento fallido: 36 otro
+[  165.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  165.2 s] intento fallido: 36 otro
+[  167.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  167.6 s] intento fallido: 36 otro
+[  170.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  170.0 s] intento fallido: 36 otro
+[  172.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  172.5 s] intento fallido: 36 otro
+[  172.9 s] reintento manual de conexión
+[  172.9 s] intento fallido: 36 otro
+[  175.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  175.4 s] intento fallido: 36 otro
+[  177.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  177.8 s] intento fallido: 36 otro
+[  180.2 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  180.2 s] intento fallido: 36 otro
+[  182.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  182.6 s] intento fallido: 36 otro
+[  185.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  185.0 s] intento fallido: 36 otro
+[  187.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  187.5 s] intento fallido: 36 otro
+[  187.9 s] reintento manual de conexión
+[  187.9 s] intento fallido: 36 otro
+[  190.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  190.4 s] intento fallido: 36 otro
+[  192.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  192.8 s] intento fallido: 36 otro
+[  194.6 s] intento fallido: 2 AUTH_EXPIRE (autenticación vencida; señal débil)
+[  196.5 s] CONECTADO en 188.8 s, IP 10.114.158.108, potencia 19.5 dBm
+[  196.5 s] RSSI  -55 dBm ########    
+[  198.5 s] RSSI  -54 dBm ########    
+[  200.5 s] RSSI  -59 dBm #######     
+[  202.5 s] RSSI  -40 dBm ########### 
+[  204.6 s] RSSI  -55 dBm ########    
+[  206.6 s] RSSI  -54 dBm ########    
+[  208.6 s] RSSI  -57 dBm #######     
+[  210.6 s] RSSI  -56 dBm #######     
+[  212.6 s] RSSI  -39 dBm ########### 
+[  214.6 s] RSSI  -37 dBm ########### 
+[  216.6 s] RSSI  -54 dBm ########    
+[  218.6 s] RSSI  -36 dBm ########### 
+[  220.6 s] RSSI  -56 dBm #######     
+[  222.6 s] RSSI  -54 dBm ########    
+[  224.6 s] RSSI  -54 dBm ########    
+[  226.6 s] RSSI  -54 dBm ########    
+[  228.6 s] RSSI  -54 dBm ########    
+[  230.6 s] RSSI  -36 dBm ########### 
+[  232.6 s] RSSI  -53 dBm ########    
+[  234.6 s] RSSI  -46 dBm #########   
+[  236.6 s] RSSI  -36 dBm ########### 
+[  238.7 s] RSSI  -57 dBm #######     
+[  240.7 s] RSSI  -72 dBm ####        
+[  242.7 s] RSSI  -59 dBm #######     
+[  244.7 s] RSSI  -62 dBm ######      
+[  246.7 s] RSSI  -67 dBm #####       
+[  248.7 s] RSSI  -51 dBm ########    
+[  250.7 s] RSSI  -46 dBm #########   
+[  252.7 s] RSSI  -38 dBm ########### 
+[  254.7 s] RSSI  -40 dBm ########### 
+[  256.7 s] RSSI  -66 dBm #####       
+[  258.7 s] RSSI  -59 dBm #######     
+[  260.7 s] RSSI  -57 dBm #######     
+[  262.7 s] RSSI  -59 dBm #######     
+[  264.7 s] RSSI  -58 dBm #######     
+[  266.7 s] RSSI  -61 dBm ######      
+[  268.7 s] RSSI  -65 dBm ######      
+[  270.8 s] RSSI  -65 dBm ######      
+[  272.8 s] RSSI  -63 dBm ######      
+[  274.8 s] RSSI  -62 dBm ######      
+[  276.8 s] RSSI  -63 dBm ######      
+[  278.8 s] RSSI  -64 dBm ######      
+[  280.8 s] RSSI  -63 dBm ######      
+[  282.8 s] RSSI  -63 dBm ######      
+[  284.8 s] RSSI  -64 dBm ######      
+[  286.8 s] RSSI  -63 dBm ######      
+[  288.8 s] RSSI  -64 dBm ######      
+[  290.8 s] RSSI  -65 dBm ######      
+[  292.8 s] RSSI  -64 dBm ######      
+[  294.8 s] RSSI  -65 dBm ######      
+[  296.8 s] RSSI  -68 dBm #####       
+[  298.8 s] RSSI  -64 dBm ######      
+[  300.8 s] RSSI  -66 dBm #####       
+[  302.8 s] RSSI  -66 dBm #####       
+[  304.9 s] RSSI  -67 dBm #####       
+[  306.9 s] RSSI  -66 dBm #####       
+[  308.9 s] RSSI  -65 dBm ######      
+[  310.9 s] RSSI  -66 dBm #####       
+[  312.9 s] RSSI  -67 dBm #####       
+[  314.9 s] RSSI  -66 dBm #####       
+[  316.9 s] RSSI  -66 dBm #####       
+[  318.9 s] RSSI  -66 dBm #####       
+[  320.9 s] RSSI  -69 dBm #####       
+[  322.9 s] RSSI  -68 dBm #####       
+[  324.9 s] RSSI  -66 dBm #####       
+[  326.9 s] RSSI  -68 dBm #####       
+[  328.9 s] RSSI  -67 dBm #####       
+[  330.9 s] RSSI  -67 dBm #####       
+[  332.9 s] RSSI  -68 dBm #####       
+[  334.9 s] RSSI  -66 dBm #####       
+[  337.0 s] RSSI  -67 dBm #####       
+[  339.0 s] RSSI  -67 dBm #####       
+[  341.0 s] RSSI  -64 dBm ######      
+[  343.0 s] RSSI  -64 dBm ######      
+[  345.0 s] RSSI  -65 dBm ######      
+[  347.0 s] RSSI  -63 dBm ######      
+[  349.0 s] RSSI  -68 dBm #####       
+[  351.0 s] RSSI  -53 dBm ########    
+[  353.0 s] RSSI  -62 dBm ######      
+[  355.0 s] RSSI  -53 dBm ########    
+[  357.0 s] RSSI  -50 dBm #########   
+[  358.3 s] CORTE: 1 otro
+[  360.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  360.7 s] intento fallido: 36 otro
+[  363.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  363.1 s] intento fallido: 36 otro
+[  365.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  365.5 s] intento fallido: 36 otro
+[  367.9 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  367.9 s] intento fallido: 36 otro
+[  370.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  370.4 s] intento fallido: 36 otro
+[  372.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  372.8 s] intento fallido: 36 otro
+[  373.3 s] reintento manual de conexión
+[  373.3 s] intento fallido: 36 otro
+[  375.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  375.7 s] intento fallido: 36 otro
+[  378.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  378.1 s] intento fallido: 36 otro
+[  380.5 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  380.5 s] intento fallido: 36 otro
+[  383.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  383.0 s] intento fallido: 36 otro
+[  385.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  385.4 s] intento fallido: 36 otro
+[  387.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  387.8 s] intento fallido: 36 otro
+[  388.3 s] reintento manual de conexión
+[  388.3 s] intento fallido: 36 otro
+[  390.7 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  390.7 s] intento fallido: 36 otro
+[  393.1 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  393.1 s] intento fallido: 36 otro
+[  395.6 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  395.6 s] intento fallido: 36 otro
+[  398.0 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  398.0 s] intento fallido: 36 otro
+[  400.4 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  400.4 s] intento fallido: 36 otro
+[  402.8 s] intento fallido: 201 NO_AP_FOUND (AP apagado, fuera de alcance o en 5 GHz)
+[  402.8 s] intento fallido: 36 otro
+[  403.3 s] reintento manual de conexión
+[  403.3 s] intento fallido: 36 otro
+[  405.7 s] RECONECTADO tras 47.4 s sin conexión (escriba 'ap' al encender el AP para medir desde ahí)
+[  405.7 s] RSSI  -65 dBm ######      
+[  407.7 s] RSSI  -79 dBm ###         
+[  409.7 s] RSSI  -77 dBm ###         
+[  411.7 s] RSSI  -72 dBm ####        
+[  413.7 s] RSSI  -65 dBm ######      
+[  415.7 s] RSSI  -55 dBm ########    
+[  417.7 s] RSSI  -58 dBm #######     
+[  419.7 s] RSSI  -58 dBm #######     
+[  421.7 s] RSSI  -58 dBm #######     
+[  423.7 s] RSSI  -59 dBm #######     
+[  425.7 s] RSSI  -58 dBm #######     
+[  427.7 s] RSSI  -61 dBm ######      
+# Comandos: estado | scan | tx 0 (potencia normal) | tx 1 (reducida 8,5 dBm)
+#           ap (escríbalo al volver a encender el AP) | resumen | reset
+[  429.7 s] RSSI  -56 dBm #######     
+[  431.7 s] RSSI  -58 dBm #######     
+[  433.8 s] RSSI  -58 dBm #######     
+# ================= RESUMEN P-00 =================
+# Potencia de transmisión: normal (19.5 dBm)
+# RSSI: mín -79, prom -59, máx -36 dBm (96 lecturas)
+# Intentos de conexión fallidos: 200
+# Cortes registrados: 1
+#   corte  1:  47.4 s sin conexión, sin marca 'ap'
+# ================================================
+[  435.8 s] RSSI  -56 dBm #######     
+[  437.8 s] RSSI  -56 dBm #######     
+[  439.8 s] RSSI  -56 dBm #######     
+[  441.8 s] RSSI  -56 dBm #######     
+[  443.8 s] RSSI  -56 dBm #######     
+[  445.8 s] RSSI  -56 dBm #######     
+[  447.8 s] RSSI  -57 dBm #######     
+[  449.8 s] RSSI  -57 dBm #######     
+[  451.8 s] RSSI  -54 dBm ########    
+[  453.8 s] RSSI  -54 dBm ########    
+[  455.8 s] RSSI  -55 dBm ########    
+[  457.8 s] RSSI  -54 dBm ########    
+[  459.8 s] RSSI  -56 dBm #######     
+[  461.8 s] RSSI  -55 dBm ########    
+[  463.8 s] RSSI  -55 dBm ########    
+[  465.9 s] RSSI  -55 dBm ########    
+[  467.9 s] RSSI  -54 dBm ########    
+[  469.9 s] RSSI  -54 dBm ########    
+[  471.9 s] RSSI  -54 dBm ########    
+[  473.9 s] RSSI  -55 dBm ########    
+[  475.9 s] RSSI  -55 dBm ########    
+[  477.9 s] RSSI  -54 dBm ########    
+[  479.9 s] RSSI  -59 dBm #######     
+[  481.9 s] RSSI  -59 dBm #######     
+[  483.9 s] RSSI  -61 dBm ######      
+[  485.9 s] RSSI  -69 dBm #####       
+[  487.9 s] RSSI  -68 dBm #####       
+[  489.9 s] RSSI  -65 dBm ######      
+[  491.9 s] RSSI  -56 dBm #######     
+[  493.9 s] RSSI  -60 dBm #######     
+[  495.9 s] RSSI  -59 dBm #######     
+[  498.0 s] RSSI  -62 dBm ######      
+[  500.0 s] RSSI  -60 dBm #######     
+[  502.0 s] RSSI  -60 dBm #######     
+[  504.0 s] RSSI  -60 dBm #######     
+[  506.0 s] RSSI  -60 dBm #######     
+[  508.0 s] RSSI  -57 dBm #######     
+[  510.0 s] RSSI  -57 dBm #######     
+[  512.0 s] RSSI  -58 dBm #######     
+[  514.0 s] RSSI  -58 dBm #######     
+[  516.0 s] RSSI  -57 dBm #######     
+[  518.0 s] RSSI  -56 dBm #######     
+[  520.0 s] RSSI  -57 dBm #######     
+[  522.0 s] RSSI  -56 dBm #######     
+[  524.0 s] RSSI  -57 dBm #######     
+[  526.0 s] RSSI  -64 dBm ######      
+[  528.0 s] RSSI  -57 dBm #######     
+[  530.0 s] RSSI  -60 dBm #######     
+[  532.1 s] RSSI  -61 dBm ######      
+[  534.1 s] RSSI  -63 dBm ######      
+[  536.1 s] RSSI  -72 dBm ####        
