@@ -10,8 +10,8 @@
 #define PIN_BOTON      6    // Pulsador a GND, INPUT_PULLUP, interrupción
 #define PIN_BOMBA      7    // LED que representa la bomba
 #define PIN_LED_RED    8    // LED integrado: estado de red (activo en bajo)
-#define PIN_DHT       10    // DHT22: temperatura y humedad del aire
-#define TIPO_DHT    DHT22
+#define PIN_DHT       10    // DHT11: temperatura y humedad del aire
+#define TIPO_DHT    DHT11   // sensor del montaje físico (Wokwi usa DHT22)
 
 // ---------------- Prioridades (mayor número = más prioridad) ---------
 #define PRIO_A_SENSORES   5
@@ -29,7 +29,7 @@
 
 // ---------------- Tiempos ---------------------------------------------
 #define PERIODO_A_MS          1000   // muestreo de la tarea A
-#define DHT_CADA_N_CICLOS        2   // DHT22 cada 2 s (no admite más rápido)
+#define DHT_CADA_N_CICLOS        2   // DHT cada 2 s (el DHT22 no admite más rápido)
 #define CICLO_B_MS             100   // timeout de la tarea B
 #define CICLO_C_MS             100   // ciclo de la tarea C
 #define ANTIRREBOTE_MS         200
@@ -51,8 +51,8 @@
 
 // ---------------- Calibración (comando serie "estado") ---------------
 // El ADC de la C3 mide hasta ~2,5 V: se calibran los extremos reales.
-#define POT_MV_MIN        0     // lectura con el potenciómetro al mínimo
-#define POT_MV_MAX     2500     // lectura con el potenciómetro al máximo
+#define POT_MV_MIN      130     // lectura con el potenciómetro al mínimo (medido: 95–142 mV)
+#define POT_MV_MAX     2900     // lectura al máximo (el ADC satura en ~2938 mV)
 // LDR: la tarea B se autocalibra al arrancar (LED apagado y encendido).
 // Si la diferencia es muy pequeña, usa este umbral fijo.
 #define LDR_UMBRAL_MV_DEFECTO  1200
@@ -74,6 +74,7 @@
 #define LARGO_Q_RESPALDO     20
 #define CAPACIDAD_RESPALDO  120   // 2 min a 1 Hz
 #define LOTE_RESPALDO        10
+#define INTERVALO_LOTE_MS  1000   // un lote del respaldo por segundo: ThingsBoard Cloud corta ráfagas de ~150 datos
 #define MUESTRAS_RECIENTES   15   // se reenvían al detectar un corte
 
 // ---------------- Mediciones -------------------------------------------

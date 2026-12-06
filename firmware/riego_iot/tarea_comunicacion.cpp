@@ -56,7 +56,7 @@ static EstadoControl leerEstado() {
 }
 
 static int valores(char *out, size_t n, const Muestra &m) {
-  if (!isnan(m.temp))   // hay al menos una lectura válida del DHT22
+  if (!isnan(m.temp))   // hay al menos una lectura válida del DHT
     return snprintf(out, n, "{\"humedadSuelo\":%u,\"temperatura\":%.1f,\"humedadAire\":%.1f}",
                     m.hSuelo, m.temp, m.hAire);
   return snprintf(out, n, "{\"humedadSuelo\":%u}", m.hSuelo);
@@ -119,9 +119,13 @@ static void publicarDiagnostico() {
   mqtt.publish(T_ATRIBUTOS, json);
 }
 
-// Envía un lote del respaldo por ciclo, para no acaparar la tarea.
+// Envía un lote del respaldo cada INTERVALO_LOTE_MS. ThingsBoard Cloud corta la
+// conexión si recibe una ráfaga grande (~150 datos en menos de 1 s, medido en P-06):
+// las muestras que publish() ya dio por enviadas se perdían en el servidor.
 static void vaciarRespaldo() {
   static Muestra lote[LOTE_RESPALDO];
+  static uint32_t tUltimoLote = 0;
+  if (millis() - tUltimoLote < INTERVALO_LOTE_MS) return;
   uint32_t primera = 0;
   uint32_t n = respaldoCopiar(lote, LOTE_RESPALDO, &primera);   // mutex corto
   if (n == 0) return;
@@ -143,6 +147,7 @@ static void vaciarRespaldo() {
   if (conTs) ok = mqtt.publish(T_TELEMETRIA, json);
   for (uint32_t i = 0; ok && i < n; i++)          // muestras sin hora: una a una
     if (!lote[i].tsMs) ok = publicarMuestra(lote[i]);
+  tUltimoLote = millis();
   if (ok) {
     respaldoDescartarHasta(primera + n);
     if (respaldoPendientes() == 0) logSerie("E,%lu,RESPALDO_VACIO", millis());
@@ -339,6 +344,90 @@ static void volcarRegistrosA() {
   }
 }
 
+// ---------------- Lista de tareas (comando "tareas") ----------------------
+// Muestra todas las tareas de FreeRTOS (las 5 del sistema y las del núcleo:
+// IDLE, WiFi, lwIP, temporizadores) con su estado, prioridad, pila y uso de
+// CPU desde la consulta anterior. La que imprime (C_comun) siempre aparece
+// como "ejecuta": con un solo núcleo, es la única en ejecución en ese instante.
+#define MAX_TAREAS 24
+static bool     tareasPeriodicas = false;      // "tareas 1": cada 2 s
+static uint32_t tUltimasTareas = 0;
+
+static const char *nombreEstadoTarea(eTaskState s) {
+  switch (s) {
+    case eRunning:   return "ejecuta";
+    case eReady:     return "lista";
+    case eBlocked:   return "bloqueada";
+    case eSuspended: return "suspend.";
+    default:         return "?";
+  }
+}
+
+static uint32_t pilaAsignada(TaskHandle_t h) {
+  if (h == hA) return PILA_A;
+  if (h == hB) return PILA_B;
+  if (h == hC) return PILA_C;
+  if (h == hD) return PILA_D;
+  if (h == hE) return PILA_E;
+  return 0;                                    // tareas del núcleo
+}
+
+static void imprimirTareas() {
+  static TaskStatus_t t[MAX_TAREAS];           // fuera de la pila de C
+  static TaskHandle_t antH[MAX_TAREAS];
+  static configRUN_TIME_COUNTER_TYPE antT[MAX_TAREAS];
+  static UBaseType_t antN = 0;
+  static configRUN_TIME_COUNTER_TYPE antTotal = 0;
+  static uint32_t antMs = 0;
+
+  // Los contadores son de 32 bits en µs y dan la vuelta cada 71,6 min: sin una
+  // consulta reciente se toma una referencia y se mide durante 1 s.
+  if (antN == 0 || millis() - antMs > 60000) {
+    configRUN_TIME_COUNTER_TYPE total0 = 0;
+    UBaseType_t n0 = uxTaskGetSystemState(t, MAX_TAREAS, &total0);
+    for (UBaseType_t i = 0; i < n0; i++) { antH[i] = t[i].xHandle; antT[i] = t[i].ulRunTimeCounter; }
+    antN = n0;
+    antTotal = total0;
+    vTaskDelay(pdMS_TO_TICKS(1000));
+  }
+
+  configRUN_TIME_COUNTER_TYPE total = 0;       // µs (esp_timer)
+  UBaseType_t n = uxTaskGetSystemState(t, MAX_TAREAS, &total);
+  if (n == 0) { logSerie("# tareas: hay más de %d, aumentar MAX_TAREAS", MAX_TAREAS); return; }
+
+  for (UBaseType_t i = 1; i < n; i++) {        // orden por prioridad, de mayor a menor
+    TaskStatus_t x = t[i];
+    UBaseType_t j = i;
+    while (j > 0 && t[j - 1].uxCurrentPriority < x.uxCurrentPriority) { t[j] = t[j - 1]; j--; }
+    t[j] = x;
+  }
+
+  configRUN_TIME_COUNTER_TYPE dt = total - antTotal;
+  logSerie("# --- %u tareas | CPU en los últimos %lu ms | heap libre %lu B",
+           (unsigned)n, (unsigned long)(dt / 1000), (unsigned long)ESP.getFreeHeap());
+  logSerie("# %-14s %-9s %4s %10s %5s %6s", "tarea", "estado", "prio", "pila libre", "uso", "CPU");
+  for (UBaseType_t i = 0; i < n; i++) {
+    configRUN_TIME_COUNTER_TYPE previo = 0;
+    for (UBaseType_t k = 0; k < antN; k++)
+      if (antH[k] == t[i].xHandle) { previo = antT[k]; break; }
+    float cpu = dt ? 100.0f * (float)(t[i].ulRunTimeCounter - previo) / (float)dt : 0.0f;
+
+    uint32_t asignada = pilaAsignada(t[i].xHandle);
+    uint32_t libre = t[i].usStackHighWaterMark;            // bytes en ESP-IDF
+    char uso[8] = "    -";
+    if (asignada) snprintf(uso, sizeof(uso), "%4lu%%", (unsigned long)((asignada - libre) * 100 / asignada));
+
+    logSerie("# %-14s %-9s %4u %10lu %5s %5.1f%%", t[i].pcTaskName,
+             nombreEstadoTarea(t[i].eCurrentState), (unsigned)t[i].uxCurrentPriority,
+             (unsigned long)libre, uso, cpu);
+  }
+
+  for (UBaseType_t i = 0; i < n; i++) { antH[i] = t[i].xHandle; antT[i] = t[i].ulRunTimeCounter; }
+  antN = n;
+  antTotal = total;
+  antMs = millis();
+}
+
 static void enviarComando(uint8_t tipo, int32_t valor) {
   Comando c = { tipo, valor };
   if (xQueueSend(qComandos, &c, 0) != pdTRUE) logSerie("# qComandos llena");
@@ -362,18 +451,22 @@ static void atenderSerie() {
     else if (!strcmp(linea, "bomba 1"))      enviarComando(CMD_SET_BOMBA, 1);
     else if (!strcmp(linea, "bomba 0"))      enviarComando(CMD_SET_BOMBA, 0);
     else if (!strcmp(linea, "stats"))        imprimirS();
+    else if (!strcmp(linea, "tareas"))       imprimirTareas();
+    else if (!strcmp(linea, "tareas 1"))     { tareasPeriodicas = true;  imprimirTareas(); tUltimasTareas = millis(); }
+    else if (!strcmp(linea, "tareas 0"))     { tareasPeriodicas = false; logSerie("# tareas: lista periódica detenida"); }
     else if (!strcmp(linea, "estado") || !strcmp(linea, "cal")) {
       EstadoControl e = leerEstado();
-      logSerie("# red=%s rssi=%d ip=%s | suelo=%u%% (pot %u mV) temp=%.1f hAire=%.1f dht=%s",
+      logSerie("# red=%s rssi=%d ip=%s | suelo=%u%% (pot %u mV) temp=%.1f hAire=%.1f dht=%s fallosDht=%lu",
                NOMBRE_ESTADO[est], WiFi.RSSI(), WiFi.localIP().toString().c_str(),
                ultimaMuestra.hSuelo, analogReadMilliVolts(PIN_POT), ultimaMuestra.temp,
-               ultimaMuestra.hAire, (ultimaMuestra.flags & FLAG_DHT_OK) ? "ok" : "error");
+               ultimaMuestra.hAire, (ultimaMuestra.flags & FLAG_DHT_OK) ? "ok" : "error",
+               (unsigned long)fallosDht);
       logSerie("# modo=%s umbral=%u bomba=%u real=%u falla=%u ldr=%u mV (umbral %u) periodo=%us pendientes=%lu",
                e.manual ? "manual" : "auto", e.umbral, e.bomba, e.bombaReal, e.falla,
                e.ldrMv, e.ldrUmbralMv, e.periodoPubS, respaldoPendientes());
     }
     else if (linea[0]) {
-      logSerie("# Comandos: estado | log 1 | log 0 | stats | periodo N | umbral N | auto | manual | bomba 1 | bomba 0");
+      logSerie("# Comandos: estado | tareas | tareas 1 | tareas 0 | log 1 | log 0 | stats | periodo N | umbral N | auto | manual | bomba 1 | bomba 0");
     }
   }
 }
@@ -417,6 +510,7 @@ void tareaComunicacion(void *) {
       volcarRegistrosA();
       if (millis() - tUltimaS >= 10000) { imprimirS(); tUltimaS = millis(); }
     }
+    if (tareasPeriodicas && millis() - tUltimasTareas >= 2000) { imprimirTareas(); tUltimasTareas = millis(); }
     ledDeRed();
     // vTaskDelay y no vTaskDelayUntil: tras un intento de conexión largo,
     // C no debe ejecutar ciclos atrasados en ráfaga.

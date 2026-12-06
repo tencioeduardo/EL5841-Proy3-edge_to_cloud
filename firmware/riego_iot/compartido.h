@@ -65,6 +65,7 @@ extern EstadoControl estado;          // protegido con mtxConfig
 extern volatile uint32_t perdidasTelemetria;   // qTelemetria llena (A)
 extern volatile uint32_t perdidasRespaldo;     // buffer lleno (D)
 extern volatile uint32_t fallosMutex;
+extern volatile uint32_t fallosDht;            // lecturas del DHT descartadas (A)
 extern volatile bool     registroActivo;       // comando serie "log 1"
 
 // Anillo de registros de la tarea A: un productor (A), un consumidor (C)
