@@ -66,10 +66,15 @@ def analizar_serie(filas):
     jitter = OrderedDict()            # tramo -> [(seq, jitter_us)]
     wcet_dht, wcet_sin = [], []
     intentos, marcas, eventos, s_lineas = [], [], [], []
-    vistos = set()
+    vistos = set()                    # (arranque, seq): seq se reinicia con cada arranque
+    arranque, ultimo_seq = 0, 0
     for pc_ms, linea in filas:
         p = linea.split(",")
         tipo = p[0]
+        if linea.startswith("# Riego IoT"):   # mensaje de arranque del firmware
+            arranque += 1
+            ultimo_seq = 0
+            continue
         if tipo == "M":
             nota = linea[2:].strip()
             marcas.append((pc_ms, nota))
@@ -77,9 +82,12 @@ def analizar_serie(filas):
                 tramo = nota or tramo
         elif tipo == "J" and len(p) >= 5:
             seq, delta, wcet = int(p[1]), int(p[3]), int(p[4])
-            if seq in vistos:                     # registros repetidos al reiniciar "log 1"
+            if seq + 10 < ultimo_seq:             # reinicio sin mensaje de arranque registrado
+                arranque += 1
+            ultimo_seq = seq
+            if (arranque, seq) in vistos:         # registros repetidos al reiniciar "log 1"
                 continue
-            vistos.add(seq)
+            vistos.add((arranque, seq))
             if seq <= 1 or delta > 3 * PERIODO_US:     # primera activación o reinicio
                 continue
             jitter.setdefault(tramo, []).append((seq, delta - PERIODO_US))
@@ -94,16 +102,21 @@ def analizar_serie(filas):
 
 
 def reconexiones(marcas, eventos):
-    """Para cada 'on': tiempo hasta el siguiente MQTT_OK. Para cada 'off': hasta la detección."""
+    """Para cada 'on': tiempo hasta el siguiente MQTT_OK. Para cada 'off': hasta la detección.
+
+    Solo cuenta el evento si ocurre antes de la marca siguiente: si se inició otro corte
+    antes de reconectar, o la caída se detectó antes de la marca 'off', ese corte se omite.
+    """
     reconex, deteccion = [], []
-    for t, nota in marcas:
-        n = nota.lower()
+    cortes = [(t, n.lower()) for t, n in marcas if n.lower() in ("on", "encendido", "off", "apagado")]
+    for i, (t, n) in enumerate(cortes):
+        limite = cortes[i + 1][0] if i + 1 < len(cortes) else float("inf")
         if n in ("on", "encendido"):
-            sig = [e for e in eventos if e[0] > t and e[1] == "MQTT_OK"]
+            sig = [e for e in eventos if t < e[0] < limite and e[1] == "MQTT_OK"]
             if sig:
                 reconex.append(sig[0][0] - t)
-        elif n in ("off", "apagado"):
-            sig = [e for e in eventos if e[0] > t and e[1] in ("CAIDA", "WIFI_CAIDO")]
+        else:
+            sig = [e for e in eventos if t < e[0] < limite and e[1] in ("CAIDA", "WIFI_CAIDO")]
             if sig:
                 deteccion.append(sig[0][0] - t)
     return reconex, deteccion

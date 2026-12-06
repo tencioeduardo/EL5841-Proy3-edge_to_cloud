@@ -32,7 +32,25 @@ def main():
     ap.add_argument("--silencio", action="store_true", help="no muestra las líneas J en pantalla")
     args = ap.parse_args()
 
-    puerto = serial.Serial(args.puerto, args.baudios, timeout=0.2)
+    def abrir():
+        # Abrir sin reiniciar la placa: con el USB nativo de la C3, la combinación
+        # DTR=0/RTS=1 reinicia el chip. Se fija DTR=1 y RTS=0 antes de abrir.
+        # write_timeout evita quedar bloqueado si la placa deja de leer.
+        p = serial.Serial()
+        p.port, p.baudrate, p.timeout, p.write_timeout = args.puerto, args.baudios, 0.2, 1
+        p.dtr, p.rts = True, False
+        p.open()
+        return p
+
+    conexion = {"puerto": abrir()}
+
+    def enviar(texto):
+        try:
+            conexion["puerto"].write((texto + "\n").encode())
+            return True
+        except (serial.SerialException, OSError):
+            return False
+
     archivo = open(args.salida, "w", newline="", encoding="utf-8")
     escritor = csv.writer(archivo)
     escritor.writerow(["pc_iso", "pc_ms", "linea"])
@@ -49,20 +67,50 @@ def main():
         for nota in sys.stdin:
             nota = nota.strip()
             if nota.startswith("!"):           # "!estado" envía un comando a la placa
-                puerto.write((nota[1:] + "\n").encode())
+                if enviar(nota[1:]):
+                    print(f">>> {nota[1:]}", flush=True)
+                else:
+                    print(f"--- no enviado (placa sin conexión): {nota[1:]}", flush=True)
                 continue
             guardar("M," + nota)
-            print(f"--- marca: {nota}")
+            print(f"--- marca: {nota}", flush=True)
 
+    def reconectar():
+        # Al reiniciar la placa (RST, subida, corte de energía) el USB nativo
+        # desaparece un momento: se reabre el puerto en cuanto vuelve.
+        guardar("M,puerto_perdido")
+        print("--- puerto perdido (¿reinicio de la placa?); esperando...", flush=True)
+        try:
+            conexion["puerto"].close()
+        except (serial.SerialException, OSError):
+            pass
+        while True:
+            time.sleep(0.3)
+            try:
+                conexion["puerto"] = abrir()
+                break
+            except (serial.SerialException, OSError):
+                continue
+        guardar("M,puerto_recuperado")
+        print("--- puerto recuperado", flush=True)
+        enviar("")                              # la primera línea tras abrir llega corrupta
+        if args.log:
+            enviar("log 1")
+
+    enviar("")
     if args.log:
         time.sleep(0.5)
-        puerto.write(b"log 1\n")
+        enviar("log 1")
     threading.Thread(target=leer_teclado, daemon=True).start()
-    print(f"Registrando en {args.salida}. Enter = marca, '!comando' = comando a la placa, Ctrl+C = salir.")
+    print(f"Registrando en {args.salida}. Enter = marca, '!comando' = comando a la placa, Ctrl+C = salir.", flush=True)
 
     try:
         while True:
-            crudo = puerto.readline()
+            try:
+                crudo = conexion["puerto"].readline()
+            except (serial.SerialException, OSError):
+                reconectar()
+                continue
             if not crudo:
                 continue
             linea = crudo.decode("utf-8", errors="replace").strip()
@@ -70,15 +118,18 @@ def main():
                 continue
             guardar(linea)
             if not (args.silencio and linea.startswith("J,")):
-                print(linea)
+                print(linea, flush=True)
     except KeyboardInterrupt:
         pass
     finally:
         if args.log:
-            puerto.write(b"log 0\n")
+            enviar("log 0")
         archivo.close()
-        puerto.close()
-        print("Listo.")
+        try:
+            conexion["puerto"].close()
+        except (serial.SerialException, OSError):
+            pass
+        print("Listo.", flush=True)
 
 
 if __name__ == "__main__":
