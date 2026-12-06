@@ -77,13 +77,13 @@ Cada requerimiento indica su origen, el elemento de diseño que lo cumple y la p
 | ID | Requerimiento | Origen | Diseño | Prueba |
 | --- | --- | --- | --- | --- |
 | RF-01 | Medir la humedad del suelo cada 1 s (0–100 %, resolución 1 %) | Instr. 3.A | Tarea A, ADC1 (GPIO0) | P-01 |
-| RF-02 | Medir temperatura (±0,5 °C) y humedad del aire cada 2 s | Instr. 3.A | Tarea A, DHT22 (GPIO10) | P-01 |
+| RF-02 | Medir temperatura (±2 °C) y humedad del aire (±5 %) cada 2 s | Instr. 3.A | Tarea A, DHT11 (GPIO10) | P-01 |
 | RF-03 | Regar si la humedad baja del umbral; detener al superar umbral + 5 % | ODS 6.4 | Tarea B | P-02 |
 | RF-04 | Verificar el estado real del actuador; reportar falla si difiere de la orden por más de 3 s | Instr. 3.A | LDR (GPIO1) y tarea B | P-03 |
 | RF-05 | Alternar modo manual/automático con un botón local | Grupo | ISR, semáforo y tarea E | P-04 |
 | RF-06 | Publicar telemetría JSON por MQTT con periodo configurable (1 s en la demostración) | Instr. 3.C | Tarea C | P-05 |
 | RF-07 | Ejecutar y responder comandos RPC de bomba, modo y umbral | Instr. 3.C | Tarea C → `qComandos` → B | P-05 |
-| RF-08 | Generar alarmas de suelo crítico, estrés térmico y falla de actuador | Instr. 3.C | Reglas del *Device Profile* | P-02, P-03 |
+| RF-08 | Generar alarmas de suelo crítico, estrés térmico y falla de actuador | Instr. 3.C | Reglas de alarma de ThingsBoard (*Alarm rules*) | P-02, P-03 |
 | RF-09 | Respaldar la telemetría sin red y reenviarla con su marca de tiempo | Instr. 3.B | Tarea D, buffer circular | P-06 |
 | RF-10 | Mostrar estado, historial y alarmas en tiempo real | Instr. 2 | Dashboard | P-05 |
 | RF-11 | Conservar el umbral ante un reinicio | Grupo | Tarea B, memoria NVS | P-04 |
@@ -98,8 +98,7 @@ Cada requerimiento indica su origen, el elemento de diseño que lo cumple y la p
 | RNF-04 | Cero muestras perdidas en un corte de 30 s; autonomía del respaldo ≥ 120 s | Grupo | Tarea D, colas dimensionadas | P-06, P-07 |
 | RNF-05 | Sin esperas indefinidas; bloqueo de la tarea C ≤ 3 s por intento | Instr. 3.B | `setSocketTimeout(2)` | P-06 |
 | RNF-06 | Uso de pila ≤ 75 % por tarea; heap libre > 50 KB | Robustez | Medición de *high water mark* | P-08 |
-| RNF-07 | Caracterizar el consumo de corriente con y sin Wi-Fi | Instr. 4 | Medidor USB | P-08 |
-| RNF-08 | Credenciales fuera del repositorio | Seguridad | `secrets.h` en `.gitignore` | Revisión |
+| RNF-07 | Credenciales fuera del repositorio | Seguridad | `secrets.h` en `.gitignore` | Revisión |
 
 ## 4. Modelado del comportamiento
 
@@ -148,7 +147,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    S["Sensores<br/>DHT22<br/>Potenciómetro"] -- "1 s / 2 s" --> M["ESP32-C3<br/>FreeRTOS: 5 tareas<br/>decisión local"]
+    S["Sensores<br/>DHT11<br/>Potenciómetro"] -- "1 s / 2 s" --> M["ESP32-C3<br/>FreeRTOS: 5 tareas<br/>decisión local"]
     M -- "MQTT" --> T["ThingsBoard<br/>panel, alarmas, RPC"]
     T -- "RPC" --> M
     M -- "orden" --> P["Bomba<br/>LED + LDR"]
@@ -157,7 +156,7 @@ flowchart LR
     T <--> O["Operador<br/>navegador web"]
 ```
 
-1. **Adquisición.** La tarea A lee el potenciómetro cada 1 s y el DHT22 cada 2 s, filtra las lecturas y envía una estructura `Muestra` a las tareas B y C por colas.
+1. **Adquisición.** La tarea A lee el potenciómetro cada 1 s y el DHT11 cada 2 s, filtra las lecturas y envía una estructura `Muestra` a las tareas B y C por colas.
 2. **Decisión local.** La tarea B compara la humedad con el umbral y acciona la bomba. Luego lee la LDR para confirmar que la bomba encendió; si orden y estado difieren por más de 3 s, marca `fallaBomba`.
 3. **Transporte.** La tarea C convierte la muestra a JSON y la publica por MQTT sobre Wi-Fi.
 4. **Nube.** ThingsBoard guarda la serie de tiempo, actualiza el panel y evalúa las reglas de alarma.
@@ -176,7 +175,7 @@ sequenceDiagram
     participant O as Operador
 
     Note over S,O: Operación normal
-    S->>A: ADC + DHT22
+    S->>A: ADC + DHT11
     A->>B: qSensores
     A->>C: qTelemetria
     B->>B: control + LDR
@@ -224,7 +223,7 @@ La humedad del suelo se emula con un potenciómetro, como permite el instructivo
 | Componente | Función | Pin | Tipo |
 | --- | --- | --- | --- |
 | ESP32-C3 Super Mini | Controlador, Wi-Fi, FreeRTOS | — | Real |
-| DHT22 | Temperatura y humedad del aire (variable 1) | GPIO10 | Real |
+| DHT11 | Temperatura y humedad del aire (variable 1) | GPIO10 | Real |
 | Potenciómetro 10 kΩ | Humedad del suelo (variable 2) | GPIO0 | Emulado |
 | LED + 220 Ω | Bomba de riego (actuador) | GPIO7 | Emulado |
 | LDR + 10 kΩ frente al LED | Retroalimentación del estado real de la bomba | GPIO1 | Real |
@@ -233,6 +232,8 @@ La humedad del suelo se emula con un potenciómetro, como permite el instructivo
 | Protoboard, cables, USB-C | Montaje y alimentación | — | Real |
 
 La LDR mide el *efecto* del actuador, no la orden: si el LED se daña o se desconecta, la lectura no coincide con la orden y se genera la alarma de falla.
+
+El montaje físico usa un DHT11 (0–50 °C, ±2 °C; 20–90 % de humedad, ±5 %), y RF-02 se ajustó a esa exactitud. La simulación en Wokwi conserva el DHT22. Las conexiones detalladas del montaje están en [`hardware/README.md`](../hardware/README.md).
 
 **Costo.** La placa es de un integrante. El resto de los componentes cuesta entre ₡7 000 y ₡12 000 en precios de referencia. ThingsBoard Cloud se usa en su plan gratuito.
 
@@ -269,10 +270,10 @@ classDiagram
         R : 10 kOhm
         salida : 0–3,3 V
     }
-    class DHT22 {
+    class DHT11 {
         <<block>>
-        T : -40–80 °C
-        precision : 0,5 °C
+        T : 0–50 °C
+        precision : 2 °C
     }
     class Bomba {
         <<block>>
@@ -308,7 +309,7 @@ classDiagram
     SistemaRiego "1" *-- "1" RedWiFi
     SistemaRiego "1" *-- "1" ThingsBoard
     NodoEdge *-- Potenciometro
-    NodoEdge *-- DHT22
+    NodoEdge *-- DHT11
     NodoEdge *-- Bomba
     NodoEdge *-- ESP32C3
     NodoEdge *-- SensorEstadoLDR
@@ -380,7 +381,7 @@ Partes del nodo *edge*, puertos de la ESP32-C3 y lo que fluye por cada conexión
 flowchart LR
     subgraph NE["ibd [Bloque] NodoEdge"]
         POT["pot: Potenciómetro"]
-        DHT["dht: DHT22"]
+        DHT["dht: DHT11"]
         BTN["btn: Pulsador"]
         BOM["bomba: LED 220 Ω"]
         LDR["ldr: LDR + 10 kΩ"]
@@ -418,7 +419,7 @@ flowchart LR
 
 | Tarea | Prio. | Activación | Función | WCET | Pila |
 | --- | --- | --- | --- | --- | --- |
-| A · Sensores | 5 | Periódica, 1 s | Lee ADC (1 s) y DHT22 (2 s), filtra y envía a colas. No imprime ni toma mutex | 6 ms con DHT; 0,2 ms sin DHT | 3072 B |
+| A · Sensores | 5 | Periódica, 1 s | Lee ADC (1 s) y DHT11 (2 s), filtra y envía a colas. No imprime ni toma mutex | 6 ms con DHT; 1 ms sin DHT | 3072 B |
 | B · Control | 4 | Comando o *timeout* de 100 ms | Control con histéresis, ejecución de comandos, verificación con LDR, detección de falla, umbral en NVS | < 1 ms | 3072 B |
 | E · Botón | 3 | Semáforo desde la ISR | Antirrebote de 200 ms y envío de comando a B | < 0,1 ms | 2048 B |
 | D · Respaldo | 2 | Muestra en `qRespaldo` | Almacena muestras en el buffer circular | < 0,1 ms | 2048 B |
@@ -469,7 +470,7 @@ typedef struct {          // 8 B
 
 ```mermaid
 flowchart LR
-    SEN["Sensores<br/>ADC, DHT22"] --> A["A · Sensores<br/>prio 5 · T = 1 s<br/>WCET 6 ms · pila 3 KB"]
+    SEN["Sensores<br/>ADC, DHT11"] --> A["A · Sensores<br/>prio 5 · T = 1 s<br/>WCET 6 ms · pila 3 KB"]
     A -- "qSensores<br/>1 × 24 B, overwrite" --> B["B · Control<br/>prio 4 · 100 ms / evento<br/>WCET < 1 ms · pila 3 KB"]
     A -- "qTelemetria<br/>20 × 24 B" --> C["C · Comunicación<br/>prio 1 · 100 ms<br/>WCET 20 ms · pila 8 KB"]
     C -- "qComandos<br/>10 × 8 B" --> B
@@ -510,6 +511,8 @@ La utilización total es $U \approx 6/1000 + 1/100 + 0{,}1/200 + 0{,}1/1000 + 20
 ### 7.5 Efecto del núcleo único
 
 Las tareas internas de Wi-Fi y TCP/IP corren en el mismo núcleo con prioridad mayor que la de la aplicación y pueden retrasar brevemente a la tarea A. Se estima un efecto de décimas de milisegundo, inferior al límite de 5 ms del RNF-01. Se medirá en las pruebas P-01 y P-06.
+
+**Resultado de las mediciones** ([`RESULTADOS_PRUEBAS.md`](RESULTADOS_PRUEBAS.md)): con la red estable, el jitter máximo de A fue 0,94 ms en P-01 y 2,2 ms en una hora de operación (P-08). Durante los cortes de red (P-06), 2 de 887 activaciones se retrasaron 30,7 ms y 7,8 ms al procesarse la desconexión o la reconexión del Wi-Fi; queda documentado como limitación. El tiempo de respuesta medido de A en los ciclos con DHT es de ~25 ms, pero 20 ms corresponden a la señal de inicio del DHT11, durante la cual A está bloqueada y no ocupa el procesador; su cómputo sigue dentro de los 6 ms del análisis.
 
 Las escrituras en la flash (NVS) también afectan a A: mientras se escribe, la caché de la flash se desactiva y, con un solo núcleo, ninguna tarea puede ejecutarse. Como el deslizador de ThingsBoard puede enviar varios `setUmbral` seguidos mientras se arrastra, B guarda el umbral en NVS solo cuando lleva 3 s sin cambiar.
 
@@ -552,7 +555,7 @@ Usuario MQTT = *access token* del dispositivo. Los datos se separan según qué 
 | Clave | Tipo | Unidad | Origen | Envío |
 | --- | --- | --- | --- | --- |
 | `humedadSuelo` | entero | % | Tarea A (potenciómetro) | Telemetría periódica |
-| `temperatura`, `humedadAire` | real | °C, % | Tarea A (DHT22) | Telemetría periódica |
+| `temperatura`, `humedadAire` | real | °C, % | Tarea A (DHT11) | Telemetría periódica |
 | `bomba`, `bombaReal` | booleano | — | Orden de B y lectura de la LDR | Telemetría al cambiar y cada 60 s |
 | `fallaBomba` | booleano | — | Detector de B | Telemetría al cambiar y cada 60 s |
 | `modo`, `umbral` | texto, entero | —, % | Configuración de B | Atributo de cliente al cambiar |
@@ -579,7 +582,7 @@ Las solicitudes llegan a `v1/devices/me/rpc/request/+` y se responden en `v1/dev
 
 ### 9.3 Alarmas
 
-Las reglas se definen en el *Device Profile* y las evalúa el nodo correspondiente de la cadena de reglas raíz. La diferencia entre la condición de creación y la de limpieza evita que la alarma oscile.
+Las reglas se definen en **Alarms → Alarm rules** de ThingsBoard 4.4 (exportadas en `thingsboard/alarm_rules.json`) y se evalúan sobre la telemetría y los atributos del dispositivo. La diferencia entre la condición de creación y la de limpieza evita que la alarma oscile.
 
 | Alarma | Creación | Limpieza | Severidad |
 | --- | --- | --- | --- |
@@ -619,26 +622,25 @@ Variables críticas: humedad del suelo (decide el riego), estado real de la bomb
 | P-00 | Enlace Wi-Fi de la placa | 10 cortes de 30 s del AP a la distancia de la demostración | Reconexión en 10 de 10 casos, ≤ 15 s |
 | P-01 | RF-01, RF-02, RNF-01 | Registro de `micros()` en cada activación de A durante 10 min, con y sin tráfico | Jitter máximo ≤ 5 ms |
 | P-02 | RF-03, RF-08 | Bajar el potenciómetro bajo el umbral y bajo 20 % | Riego activo y alarma de suelo crítico |
-| P-03 | RF-04, RF-08 | Tapar o desconectar el LED con la bomba encendida | Falla en ≤ 3 s y alarma |
+| P-03 | RF-04, RF-08 | Tapar o desconectar el LED con la bomba encendida | Falla declarada entre 3 y 3,1 s (RF-04: diferencia de más de 3 s) y alarma |
 | P-04 | RF-05, RF-11 | Presionar el botón; cambiar el umbral y reiniciar | Cambia el modo; el umbral se conserva |
 | P-05 | RF-06, RF-07, RF-10, RNF-02 | 20 comandos RPC; comparar hora del servidor con el cambio en GPIO7 | Percentil 95 < 1 s |
 | P-06 | RF-09, RNF-03 a RNF-05 | 10 cortes de 30 s | A sin cambios; reconexión ≤ 15 s; 0 pérdidas |
 | P-07 | RNF-04 | Corte de 3 min | Solo se pierden las muestras que exceden el buffer, y se contabilizan |
-| P-08 | RNF-06, RNF-07 | 1 h de operación continua | Pila ≤ 75 %, heap > 50 KB, corriente registrada |
-| P-09 | Red del laboratorio | Conexión MQTT en la red del laboratorio | Conecta al puerto 1883 |
+| P-08 | RNF-06 | 1 h de operación continua | Pila ≤ 75 %, heap > 50 KB, sin reinicios |
 
-**Métricas para el artículo (E3):** distribución del jitter de A con y sin red, WCET por tarea, latencia RPC (p50, p95, máximo), tiempo de reconexión, muestras perdidas por corte, uso de pila y heap, y consumo de corriente. Los datos se guardan como `.csv` en [`mediciones/datos/`](../mediciones/datos/).
+**Métricas para el artículo (E3):** distribución del jitter de A con y sin red, WCET por tarea, latencia RPC (p50, p95, máximo), tiempo de reconexión, muestras perdidas por corte y uso de pila y heap. Los datos se guardan como `.csv` en [`mediciones/datos/`](../mediciones/datos/).
 
 ## 11. Riesgos
 
 | Riesgo | Prob. | Impacto | Mitigación |
 | --- | --- | --- | --- |
 | Antena débil en algunas revisiones de la Super Mini [7] | Media | Alto | Prueba P-00; `WiFi.setTxPower(WIFI_POWER_8_5dBm)` después de `WiFi.begin()`; no soldar o retirar el pin 21 del conector, que queda junto al cristal; si persiste, ESP32 DevKit V1 con el mismo firmware |
-| Red del laboratorio con puerto 1883 bloqueado o portal cautivo | Media | Alto | Prueba P-09; hotspot de 2,4 GHz |
+| Red del laboratorio con puerto 1883 bloqueado o portal cautivo | Media | Alto | El nodo usa siempre la zona Wi-Fi de 2,4 GHz de un celular del equipo |
 | Cuota del plan gratuito de ThingsBoard (1 M puntos/mes) | Media | Alto | Tres variables periódicas, estados al cambiar y configuración como atributos ([sección 9.1](#91-telemetría)); 5 s durante el desarrollo; no dejar la placa publicando sin supervisión |
 | Falsas fallas de la bomba por la luz ambiente sobre la LDR | Media | Medio | Cubrir el LED y la LDR con un tubo opaco y calibrar el umbral de la LDR en el laboratorio |
 | Retraso de A por la pila Wi-Fi (núcleo único) | Baja | Medio | A con la prioridad más alta; medición en P-01 y P-06 |
-| Lectura inválida del DHT22 | Media | Bajo | Marcar la muestra y conservar el último valor válido |
+| Lectura inválida del DHT11 | Media | Bajo | Marcar la muestra y conservar el último valor válido; lectura propia con las interrupciones desactivadas a lo sumo ~5 ms |
 | Plazo de una semana para E2 | Alta | Alto | Primero A, B, C, RPC, una alarma y reconexión; luego D, E y métricas |
 
 ## 12. Repositorio
@@ -647,11 +649,14 @@ Variables críticas: humedad del suelo (decide el riego), estado real de la bomb
 EL5841-Proy3-edge_to_cloud/
 ├── README.md                visión general, conexiones, compilación y uso
 ├── firmware/riego_iot/      sketch de Arduino: tareas, red, sensores; secrets.example.h
-├── thingsboard/             dashboard, device profile y rule chain exportados (.json)
-├── hardware/                diagrama de conexiones y fotos del montaje
+├── firmware/prueba_wifi/    prueba P-00 del enlace Wi-Fi
+├── thingsboard/             dashboard, perfil de dispositivo y reglas de alarma exportados (.json)
+├── hardware/                conexiones del montaje
+├── simulacion/wokwi/        simulación del circuito
 ├── docs/
 │   ├── PROPUESTA.md         E1: este documento
-│   ├── diagramas/           fuentes editables de los diagramas
+│   ├── GUIA_USO.md          modos de operación y dashboard
+│   ├── RESULTADOS_PRUEBAS.md resultados de las pruebas
 │   └── BITACORA.md          registro de actividades
 ├── mediciones/
 │   ├── datos/               registros .csv de las pruebas
@@ -661,7 +666,6 @@ EL5841-Proy3-edge_to_cloud/
 
 ## 13. Cronograma
 
-Ambos integrantes revisan el firmware completo para la defensa oral.
 
 | Entregable | Actividades | Frente |
 | --- | --- | --- |
@@ -671,7 +675,7 @@ Ambos integrantes revisan el firmware completo para la defensa oral.
 | E2 (30 nov.–5 dic.) | Tareas A, B y C con colas y mutex; telemetría; RPC; alarma de suelo crítico; reconexión | Firmware y hardware |
 | | Tareas D y E; retroalimentación con LDR | Firmware y hardware |
 | | Widgets RPC, tres alarmas y exportación de configuraciones | ThingsBoard y documentación |
-| | Pruebas P-01 a P-09 y ensayo del corte de 30 s | Ambos |
+| | Pruebas P-01 a P-08 y ensayo del corte de 30 s | Ambos |
 | E3 (7–10 dic.) | Introducción, ODS y trabajos relacionados | ThingsBoard y documentación |
 | | Diseño del sistema y resultados | Firmware y hardware |
 | | Conclusiones, escalabilidad y revisión final | Ambos |
@@ -691,14 +695,14 @@ Ambos integrantes revisan el firmware completo para la defensa oral.
 | Reconexión asíncrona sin `while(!connected)` | Máquina de estados en C | 8.2 |
 | MQTT con JSON y telemetría periódica | Tres variables periódicas, estados al cambiar y atributos de configuración; periodo configurable | 9.1 |
 | RPC desde un widget | `setBomba`, `setModo`, `setUmbral` | 9.2 |
-| Regla de alarma | Cuatro reglas en el *Device Profile* | 9.3 |
+| Regla de alarma | Cuatro reglas de alarma (*Alarm rules*) | 9.3 |
 | Resiliencia ante 30 s sin red | Prioridades, colas sin espera y respaldo | 8.2, 10 |
 | Problema nacional y ODS | Riego en el corredor seco, meta 6.4 | 1 |
 | Matriz de trazabilidad | 11 RF y 8 RNF con origen, diseño y prueba | 3 |
 | Casos de uso y ConOps | Siete casos de uso, ConOps y secuencia | 4 |
 | BDD e IBD | BDD físico, BDD del firmware e IBD del nodo | 6 |
 | Arquitectura FreeRTOS (tareas, prioridades, WCET, pilas, recursos, canales) | Tablas y diagrama | 7 |
-| Pruebas de estrés de red | P-00, P-06, P-07, P-09 | 10 |
+| Pruebas de estrés de red | P-00, P-06, P-07 | 10 |
 | Prototipo del dashboard y variables críticas | Boceto y variables críticas | 9.4 |
 
 ## 15. Referencias
