@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "author": "Grupo EL5841 - Riego IoT",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-c3-devkitm-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot", "top": -120, "left": -230, "attrs": { "value": "50" } },
+    { "type": "wokwi-dht22", "id": "dht", "top": -150, "left": 200, "attrs": { "temperature": "27.4", "humidity": "71" } },
+    { "type": "wokwi-led", "id": "bomba", "top": 190, "left": 230, "attrs": { "color": "blue", "label": "Bomba" } },
+    { "type": "wokwi-resistor", "id": "r_bomba", "top": 250, "left": 140, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_red", "top": 190, "left": 320, "attrs": { "color": "green", "label": "Red (activo en bajo)" } },
+    { "type": "wokwi-resistor", "id": "r_red", "top": 130, "left": 330, "rotate": 90, "attrs": { "value": "330" } },
+    { "type": "wokwi-pushbutton", "id": "boton", "top": 220, "left": -230, "attrs": { "color": "red", "label": "Modo" } },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr", "top": 60, "left": -330, "attrs": { "lux": "50" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "pot:VCC", "esp:3V3.1", "red", [] ],
+    [ "pot:GND", "esp:GND.1", "black", [] ],
+    [ "pot:SIG", "esp:0", "orange", [] ],
+
+    [ "dht:VCC", "esp:3V3.1", "red", [] ],
+    [ "dht:GND", "esp:GND.1", "black", [] ],
+    [ "dht:SDA", "esp:10", "green", [] ],
+
+    [ "esp:7", "r_bomba:1", "blue", [] ],
+    [ "r_bomba:2", "bomba:A", "blue", [] ],
+    [ "bomba:C", "esp:GND.1", "black", [] ],
+
+    [ "esp:3V3.1", "r_red:1", "red", [] ],
+    [ "r_red:2", "led_red:A", "red", [] ],
+    [ "led_red:C", "esp:8", "green", [] ],
+
+    [ "boton:1.l", "esp:6", "purple", [] ],
+    [ "boton:2.l", "esp:GND.1", "black", [] ],
+
+    [ "ldr:VCC", "esp:3V3.1", "red", [] ],
+    [ "ldr:GND", "esp:GND.1", "black", [] ],
+    [ "ldr:AO", "esp:1", "yellow", [] ]
+  ],
+  "dependencies": {}
+}

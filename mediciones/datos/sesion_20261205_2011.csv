@@ -1,0 +1,1178 @@
+pc_iso,pc_ms,linea
+2026-12-05T20:11:41.639,1796523101639,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.8 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:11:41.641,1796523101641,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:11:51.211,1796523111211,"M,verif_dht_inicio"
+2026-12-05T20:11:51.250,1796523111250,# registro activo
+2026-12-05T20:11:51.254,1796523111254,"S,29064,2480,2356,5620,2728,2716,173144,164428,0,0,0,0,-53,CONECTADO"
+2026-12-05T20:11:51.754,1796523111754,"J,28,29518611,1000005,721"
+2026-12-05T20:11:52.754,1796523112754,"J,29,30518606,999995,24055"
+2026-12-05T20:11:53.758,1796523113758,"J,30,31518608,1000002,714"
+2026-12-05T20:11:54.759,1796523114759,"J,31,32518609,1000001,24062"
+2026-12-05T20:11:55.759,1796523115759,"J,32,33518608,999999,779"
+2026-12-05T20:11:56.759,1796523116759,"J,33,34518610,1000002,24061"
+2026-12-05T20:11:57.762,1796523117762,"J,34,35518607,999997,837"
+2026-12-05T20:11:58.766,1796523118766,"J,35,36518604,999997,24013"
+2026-12-05T20:11:59.767,1796523119767,"J,36,37518600,999996,795"
+2026-12-05T20:12:00.767,1796523120767,"J,37,38518608,1000008,24043"
+2026-12-05T20:12:01.270,1796523121270,"S,39080,2480,2356,5620,2728,2716,173144,164428,0,0,0,0,-54,CONECTADO"
+2026-12-05T20:12:01.770,1796523121770,"J,38,39518610,1000002,735"
+2026-12-05T20:12:02.770,1796523122770,"J,39,40518607,999997,24142"
+2026-12-05T20:12:03.774,1796523123774,"J,40,41518609,1000002,713"
+2026-12-05T20:12:04.775,1796523124775,"J,41,42518606,999997,24066"
+2026-12-05T20:12:05.775,1796523125775,"J,42,43518609,1000003,778"
+2026-12-05T20:12:06.775,1796523126775,"J,43,44518608,999999,24059"
+2026-12-05T20:12:07.777,1796523127777,"J,44,45518608,1000000,761"
+2026-12-05T20:12:08.782,1796523128782,"J,45,46519065,1000457,24672"
+2026-12-05T20:12:09.782,1796523129782,"J,46,47518610,999545,715"
+2026-12-05T20:12:10.783,1796523130783,"J,47,48518610,1000000,24055"
+2026-12-05T20:12:11.286,1796523131286,"S,49096,2480,2356,5620,2728,2716,173144,164428,0,0,0,0,-54,CONECTADO"
+2026-12-05T20:12:11.785,1796523131785,"J,48,49518609,999999,713"
+2026-12-05T20:12:12.786,1796523132786,"J,49,50518614,1000005,24056"
+2026-12-05T20:12:13.790,1796523133790,"J,50,51518606,999992,837"
+2026-12-05T20:12:14.791,1796523134791,"J,51,52518608,1000002,24055"
+2026-12-05T20:12:15.791,1796523135791,"J,52,53518609,1000001,785"
+2026-12-05T20:12:16.792,1796523136792,"J,53,54518610,1000001,24061"
+2026-12-05T20:12:17.795,1796523137795,"J,54,55518610,1000000,808"
+2026-12-05T20:12:18.799,1796523138799,"J,55,56518607,999997,24060"
+2026-12-05T20:12:19.800,1796523139800,"J,56,57518609,1000002,753"
+2026-12-05T20:12:20.801,1796523140801,"J,57,58518606,999997,24041"
+2026-12-05T20:12:21.301,1796523141301,# registro detenido
+2026-12-05T20:12:21.305,1796523141305,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1641 mV) temp=23.8 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:21.307,1796523141307,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:22.230,1796523142230,"M,verif_dht_fin"
+2026-12-05T20:12:33.427,1796523153427,"M,estres_dht_inicio"
+2026-12-05T20:12:33.531,1796523153531,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.8 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:33.533,1796523153533,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:35.537,1796523155537,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.8 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:35.538,1796523155538,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:37.539,1796523157539,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:37.541,1796523157541,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:39.548,1796523159548,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:39.549,1796523159549,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:41.550,1796523161550,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:41.551,1796523161551,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:43.552,1796523163552,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1640 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:43.553,1796523163553,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:45.558,1796523165558,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:45.560,1796523165560,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:47.561,1796523167561,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:47.563,1796523167563,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:49.571,1796523169571,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:49.572,1796523169572,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:51.573,1796523171573,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1633 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:51.575,1796523171575,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:53.575,1796523173575,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:53.577,1796523173577,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:55.581,1796523175581,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:55.583,1796523175583,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:57.583,1796523177583,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:57.585,1796523177585,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:12:59.594,1796523179594,# red=CONECTADO rssi=-51 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:12:59.596,1796523179596,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:01.596,1796523181596,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:01.597,1796523181597,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:03.598,1796523183598,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:03.599,1796523183599,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:05.604,1796523185604,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:05.606,1796523185606,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:07.605,1796523187605,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:07.606,1796523187606,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:09.613,1796523189613,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:09.614,1796523189614,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:11.716,1796523191716,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:11.718,1796523191718,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:13.718,1796523193718,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1655 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:13.720,1796523193720,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:15.724,1796523195724,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:15.725,1796523195725,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:17.727,1796523197727,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:17.728,1796523197728,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:19.738,1796523199738,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:19.739,1796523199739,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:21.739,1796523201739,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:21.741,1796523201741,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:23.744,1796523203744,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:23.745,1796523203745,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:25.751,1796523205751,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:25.753,1796523205753,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:27.756,1796523207756,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:27.758,1796523207758,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:29.762,1796523209762,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1658 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:29.764,1796523209764,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:31.767,1796523211767,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:31.769,1796523211769,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:33.770,1796523213770,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1655 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:33.772,1796523213772,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:35.776,1796523215776,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:35.778,1796523215778,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:37.778,1796523217778,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:37.780,1796523217780,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:39.785,1796523219785,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1641 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:39.787,1796523219787,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:41.790,1796523221790,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:41.792,1796523221792,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:43.794,1796523223794,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:43.795,1796523223795,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:45.799,1796523225799,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1658 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:45.801,1796523225801,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:47.803,1796523227803,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:47.804,1796523227804,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:49.809,1796523229809,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.7 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:13:49.810,1796523229810,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:51.910,1796523231910,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:13:51.912,1796523231912,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:53.920,1796523233920,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:13:53.922,1796523233922,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:55.922,1796523235922,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:55.923,1796523235923,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:57.927,1796523237927,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.6 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:57.928,1796523237928,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:13:59.932,1796523239932,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.7 hAire=85.0 dht=ok fallosDht=0
+2026-12-05T20:13:59.934,1796523239934,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:01.935,1796523241935,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:01.937,1796523241937,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:03.874,1796523243874,"M,estres_dht_fin"
+2026-12-05T20:14:10.920,1796523250920,"M,estres_dht2_inicio"
+2026-12-05T20:14:10.948,1796523250948,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:10.950,1796523250950,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:12.955,1796523252955,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:12.957,1796523252957,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:14.960,1796523254960,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:14.961,1796523254961,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:16.962,1796523256962,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:16.964,1796523256964,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:19.068,1796523259068,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:19.070,1796523259070,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=22 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:21.070,1796523261070,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:21.072,1796523261072,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=23 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:23.078,1796523263078,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1654 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:23.080,1796523263080,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=23 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:25.086,1796523265086,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:25.088,1796523265088,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:27.091,1796523267091,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:27.093,1796523267093,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:29.096,1796523269096,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:29.097,1796523269097,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:31.099,1796523271099,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:31.101,1796523271101,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=23 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:33.100,1796523273100,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:33.102,1796523273102,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:35.109,1796523275109,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:35.111,1796523275111,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:37.112,1796523277112,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:37.114,1796523277114,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:39.119,1796523279119,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:39.120,1796523279120,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:41.125,1796523281125,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:41.127,1796523281127,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:43.127,1796523283127,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1637 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:43.128,1796523283128,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:45.136,1796523285136,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:45.138,1796523285138,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:47.139,1796523287139,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:47.141,1796523287141,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:49.145,1796523289145,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:49.147,1796523289147,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:51.146,1796523291146,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:51.148,1796523291148,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:53.148,1796523293148,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:53.150,1796523293150,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:55.156,1796523295156,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.6 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:55.158,1796523295158,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:57.158,1796523297158,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:57.159,1796523297159,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:14:59.162,1796523299162,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:14:59.163,1796523299163,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:01.265,1796523301265,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:01.267,1796523301267,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:03.267,1796523303267,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:03.269,1796523303269,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:05.274,1796523305274,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1657 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:05.276,1796523305276,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:07.276,1796523307276,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:07.277,1796523307277,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:09.282,1796523309282,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:09.284,1796523309284,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:11.285,1796523311285,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:11.287,1796523311287,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:13.287,1796523313287,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:13.289,1796523313289,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:15.295,1796523315295,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:15.296,1796523315296,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:17.298,1796523317298,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1652 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:17.298,1796523317298,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=22 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:19.305,1796523319305,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:19.306,1796523319306,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:21.306,1796523321306,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:21.307,1796523321307,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=23 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:23.311,1796523323311,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:23.312,1796523323312,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:25.326,1796523325326,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1654 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:25.328,1796523325328,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:27.333,1796523327333,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1641 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:27.335,1796523327335,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:29.338,1796523329338,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:29.340,1796523329340,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:31.341,1796523331341,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:31.343,1796523331343,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:33.343,1796523333343,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:33.345,1796523333345,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:35.352,1796523335352,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:35.353,1796523335353,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:37.354,1796523337354,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:37.356,1796523337356,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:39.360,1796523339360,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:39.361,1796523339361,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:41.362,1796523341362,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:41.363,1796523341363,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:43.464,1796523343464,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:43.467,1796523343467,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:45.472,1796523345472,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:45.473,1796523345473,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:47.474,1796523347474,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:47.475,1796523347475,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:49.481,1796523349481,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:49.482,1796523349482,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:51.482,1796523351482,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:51.484,1796523351484,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:53.484,1796523353484,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1654 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:53.486,1796523353486,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:55.490,1796523355490,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:55.492,1796523355492,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:57.495,1796523357495,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:57.498,1796523357498,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:15:59.501,1796523359501,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:15:59.503,1796523359503,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:01.503,1796523361503,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:01.504,1796523361504,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:03.506,1796523363506,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:03.507,1796523363507,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:05.512,1796523365512,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:05.514,1796523365514,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:07.523,1796523367523,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:07.525,1796523367525,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:09.529,1796523369529,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1637 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:09.531,1796523369531,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:11.530,1796523371530,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:11.532,1796523371532,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:13.533,1796523373533,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:13.535,1796523373535,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:15.538,1796523375538,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:15.540,1796523375540,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:17.545,1796523377545,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:17.547,1796523377547,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:19.552,1796523379552,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:19.554,1796523379554,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:21.653,1796523381653,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:21.655,1796523381655,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:23.660,1796523383660,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:23.663,1796523383663,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:25.667,1796523385667,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:25.669,1796523385669,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:27.675,1796523387675,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:27.677,1796523387677,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:29.681,1796523389681,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:29.683,1796523389683,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:31.683,1796523391683,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1637 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:31.685,1796523391685,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:33.687,1796523393687,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:33.689,1796523393689,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:35.692,1796523395692,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:35.693,1796523395693,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:37.698,1796523397698,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:37.700,1796523397700,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:39.704,1796523399704,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:39.705,1796523399705,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:41.706,1796523401706,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:41.708,1796523401708,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:43.708,1796523403708,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:43.710,1796523403710,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:45.717,1796523405717,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:45.720,1796523405720,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:47.724,1796523407724,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:47.726,1796523407726,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:49.730,1796523409730,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:49.732,1796523409732,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:51.732,1796523411732,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:51.734,1796523411734,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:53.734,1796523413734,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:53.736,1796523413736,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:55.740,1796523415740,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:55.741,1796523415741,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:57.744,1796523417744,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:57.746,1796523417746,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:16:59.752,1796523419752,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:16:59.754,1796523419754,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:01.754,1796523421754,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:01.755,1796523421755,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:03.756,1796523423756,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:03.758,1796523423758,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:05.864,1796523425864,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:05.866,1796523425866,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:07.869,1796523427869,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:07.870,1796523427870,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:09.874,1796523429874,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:09.876,1796523429876,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:11.876,1796523431876,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:11.878,1796523431878,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:13.882,1796523433882,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:13.884,1796523433884,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:15.884,1796523435884,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:15.886,1796523435886,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:17.886,1796523437886,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:17.887,1796523437887,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:19.896,1796523439896,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:19.898,1796523439898,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:21.898,1796523441898,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:21.899,1796523441899,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:23.906,1796523443906,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1633 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:23.908,1796523443908,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:25.910,1796523445910,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:25.911,1796523445911,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:27.918,1796523447918,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:27.920,1796523447920,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:29.931,1796523449931,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:17:29.933,1796523449933,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:31.934,1796523451934,# red=CONECTADO rssi=-55 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:31.935,1796523451935,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:33.940,1796523453940,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:33.942,1796523453942,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:35.942,1796523455942,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:35.944,1796523455944,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:37.944,1796523457944,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1666 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:37.946,1796523457946,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:39.951,1796523459951,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:39.953,1796523459953,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:41.952,1796523461952,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:41.954,1796523461954,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:43.959,1796523463959,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:43.961,1796523463961,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:45.961,1796523465961,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:45.962,1796523465962,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:48.063,1796523468063,# red=CONECTADO rssi=-52 ip=172.16.32.108 | suelo=54% (pot 1637 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:48.065,1796523468065,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:50.075,1796523470075,# red=CONECTADO rssi=-53 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:50.076,1796523470076,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:52.076,1796523472076,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:52.078,1796523472078,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:54.082,1796523474082,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:54.083,1796523474083,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:56.084,1796523476084,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:56.086,1796523476086,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:17:58.087,1796523478087,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:17:58.088,1796523478088,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:00.096,1796523480096,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1635 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:18:00.098,1796523480098,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:02.098,1796523482098,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:18:02.099,1796523482099,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:04.103,1796523484103,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:18:04.104,1796523484104,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:06.105,1796523486105,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:18:06.107,1796523486107,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:08.108,1796523488108,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:18:08.111,1796523488111,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=12 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:10.117,1796523490117,# red=CONECTADO rssi=-40 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:18:10.118,1796523490118,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:18:12.070,1796523492070,"M,estres_dht2_fin"
+2026-12-05T20:19:06.752,1796523546752,"M,estres_dht3_inicio"
+2026-12-05T20:19:06.784,1796523546784,# red=CONECTADO rssi=-51 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:06.785,1796523546785,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:08.784,1796523548784,# red=CONECTADO rssi=-56 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:08.785,1796523548785,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:10.793,1796523550793,# red=CONECTADO rssi=-62 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:10.795,1796523550795,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=22 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:12.797,1796523552797,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:12.798,1796523552798,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:14.903,1796523554903,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:14.904,1796523554904,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:16.905,1796523556905,# red=CONECTADO rssi=-64 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.4 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:19:16.906,1796523556906,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:18.911,1796523558911,# red=CONECTADO rssi=-54 ip=172.16.32.108 | suelo=54% (pot 1652 mV) temp=23.5 hAire=86.0 dht=ok fallosDht=0
+2026-12-05T20:19:18.913,1796523558913,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=23 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:20.914,1796523560914,# red=CONECTADO rssi=-59 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.4 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:20.915,1796523560915,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:22.923,1796523562923,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:22.925,1796523562925,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:24.931,1796523564931,# red=CONECTADO rssi=-43 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:24.933,1796523564933,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=22 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:26.937,1796523566937,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=0
+2026-12-05T20:19:26.938,1796523566938,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:28.942,1796523568942,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=87.0 dht=error fallosDht=1
+2026-12-05T20:19:28.944,1796523568944,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=8 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:30.945,1796523570945,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1658 mV) temp=23.5 hAire=87.0 dht=error fallosDht=2
+2026-12-05T20:19:30.946,1796523570946,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=14 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:32.949,1796523572949,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.5 hAire=87.0 dht=error fallosDht=3
+2026-12-05T20:19:32.951,1796523572951,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=12 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:34.955,1796523574955,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1654 mV) temp=23.5 hAire=87.0 dht=error fallosDht=4
+2026-12-05T20:19:34.957,1796523574957,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:36.957,1796523576957,# red=CONECTADO rssi=-40 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=87.0 dht=error fallosDht=5
+2026-12-05T20:19:36.959,1796523576959,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:38.964,1796523578964,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=87.0 dht=error fallosDht=6
+2026-12-05T20:19:38.966,1796523578966,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=11 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:40.966,1796523580966,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.5 hAire=87.0 dht=error fallosDht=7
+2026-12-05T20:19:40.968,1796523580968,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:42.971,1796523582971,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1654 mV) temp=23.5 hAire=87.0 dht=error fallosDht=8
+2026-12-05T20:19:42.973,1796523582973,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=8 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:44.977,1796523584977,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.5 hAire=87.0 dht=error fallosDht=9
+2026-12-05T20:19:44.979,1796523584979,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:46.979,1796523586979,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=56% (pot 1666 mV) temp=23.5 hAire=87.0 dht=ok fallosDht=9
+2026-12-05T20:19:46.981,1796523586981,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=284 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:49.004,1796523589004,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=89.0 dht=ok fallosDht=9
+2026-12-05T20:19:49.005,1796523589005,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=582 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:51.008,1796523591008,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1655 mV) temp=23.5 hAire=92.0 dht=ok fallosDht=9
+2026-12-05T20:19:51.010,1796523591010,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=25 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:53.013,1796523593013,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=95.0 dht=ok fallosDht=9
+2026-12-05T20:19:53.014,1796523593014,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:55.019,1796523595019,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.5 hAire=95.0 dht=ok fallosDht=9
+2026-12-05T20:19:55.020,1796523595020,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:57.021,1796523597021,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.6 hAire=95.0 dht=ok fallosDht=9
+2026-12-05T20:19:57.022,1796523597022,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:19:59.026,1796523599026,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.7 hAire=94.0 dht=ok fallosDht=9
+2026-12-05T20:19:59.027,1796523599027,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:01.030,1796523601030,# red=CONECTADO rssi=-40 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.7 hAire=92.0 dht=ok fallosDht=9
+2026-12-05T20:20:01.032,1796523601032,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:03.135,1796523603135,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=23.8 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:03.137,1796523603137,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:05.144,1796523605144,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=23.8 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:05.146,1796523605146,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:07.146,1796523607146,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.8 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:07.147,1796523607147,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:09.152,1796523609152,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.8 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:09.154,1796523609154,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:11.154,1796523611154,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=23.8 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:11.155,1796523611155,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=49 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:13.157,1796523613157,# red=CONECTADO rssi=-40 ip=172.16.32.108 | suelo=54% (pot 1658 mV) temp=23.9 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:13.159,1796523613159,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:15.166,1796523615166,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.9 hAire=91.0 dht=ok fallosDht=9
+2026-12-05T20:20:15.168,1796523615168,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:17.167,1796523617167,# red=CONECTADO rssi=-39 ip=172.16.32.108 | suelo=54% (pot 1669 mV) temp=23.9 hAire=90.0 dht=ok fallosDht=9
+2026-12-05T20:20:17.169,1796523617169,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:19.175,1796523619175,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=23.9 hAire=89.0 dht=ok fallosDht=9
+2026-12-05T20:20:19.177,1796523619177,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:26.286,1796523626286,"M,estres_dht3_fin"
+2026-12-05T20:20:43.604,1796523643604,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:43.606,1796523643606,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:44.694,1796523644694,"M,P03_inicio"
+2026-12-05T20:20:44.714,1796523644714,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:44.716,1796523644716,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1822 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:45.015,1796523645015,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:45.015,1796523645015,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:45.318,1796523645318,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:45.320,1796523645320,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:45.519,1796523645519,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:45.521,1796523645521,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:45.822,1796523645822,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1671 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:45.824,1796523645824,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:46.023,1796523646023,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:46.025,1796523646025,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:46.326,1796523646326,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:46.327,1796523646327,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:46.528,1796523646528,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:46.530,1796523646530,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:46.831,1796523646831,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:46.832,1796523646832,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1819 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:47.134,1796523647134,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:47.135,1796523647135,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1825 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:47.335,1796523647335,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:47.337,1796523647337,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1810 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:47.638,1796523647638,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:47.640,1796523647640,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:47.840,1796523647840,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:47.842,1796523647842,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:48.143,1796523648143,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:48.144,1796523648144,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:48.347,1796523648347,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:48.349,1796523648349,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:48.648,1796523648648,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:48.650,1796523648650,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1819 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:48.954,1796523648954,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:48.956,1796523648956,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:49.156,1796523649156,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:49.157,1796523649157,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:49.458,1796523649458,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:49.460,1796523649460,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:49.661,1796523649661,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:49.662,1796523649662,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1818 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:49.962,1796523649962,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:49.964,1796523649964,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:50.163,1796523650163,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:50.164,1796523650164,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:50.467,1796523650467,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:50.469,1796523650469,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:50.768,1796523650768,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:50.770,1796523650770,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:50.970,1796523650970,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:50.972,1796523650972,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:51.272,1796523651272,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:51.274,1796523651274,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:51.474,1796523651474,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:51.476,1796523651476,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:51.776,1796523651776,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1655 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:51.778,1796523651778,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:51.979,1796523651979,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:51.981,1796523651981,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:52.281,1796523652281,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:52.283,1796523652283,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:52.584,1796523652584,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:52.586,1796523652586,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:52.788,1796523652788,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1647 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:52.789,1796523652789,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:53.090,1796523653090,# red=CONECTADO rssi=-62 ip=172.16.32.108 | suelo=55% (pot 1677 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:53.092,1796523653092,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1807 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:53.292,1796523653292,# red=CONECTADO rssi=-62 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:53.294,1796523653294,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:53.595,1796523653595,# red=CONECTADO rssi=-62 ip=172.16.32.108 | suelo=55% (pot 1667 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:53.596,1796523653596,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:53.802,1796523653802,# red=CONECTADO rssi=-62 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:53.803,1796523653803,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1803 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:54.104,1796523654104,# red=CONECTADO rssi=-62 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:54.105,1796523654105,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:54.406,1796523654406,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:54.407,1796523654407,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:54.609,1796523654609,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:54.611,1796523654611,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:54.915,1796523654915,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:54.917,1796523654917,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1806 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:55.118,1796523655118,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:55.120,1796523655120,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1804 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:55.420,1796523655420,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:55.422,1796523655422,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:55.622,1796523655622,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:55.624,1796523655624,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:55.925,1796523655925,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:55.927,1796523655927,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:56.127,1796523656127,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:56.129,1796523656129,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:56.429,1796523656429,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:56.431,1796523656431,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:56.731,1796523656731,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1690 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:56.733,1796523656733,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1806 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:56.933,1796523656933,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:56.935,1796523656935,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:57.235,1796523657235,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1667 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:57.237,1796523657237,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:57.437,1796523657437,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:57.439,1796523657439,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:57.739,1796523657739,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:57.741,1796523657741,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:58.041,1796523658041,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:58.043,1796523658043,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:58.243,1796523658243,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:58.245,1796523658245,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1817 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:58.545,1796523658545,# red=CONECTADO rssi=-40 ip=172.16.32.108 | suelo=55% (pot 1654 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:58.547,1796523658547,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:58.747,1796523658747,# red=CONECTADO rssi=-40 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:58.748,1796523658748,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:59.053,1796523659053,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:59.055,1796523659055,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1801 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:59.255,1796523659255,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1647 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:59.257,1796523659257,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1819 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:59.557,1796523659557,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:59.559,1796523659559,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:20:59.758,1796523659758,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1679 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:20:59.759,1796523659759,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:00.060,1796523660060,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:00.061,1796523660061,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:00.364,1796523660364,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:00.366,1796523660366,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:00.566,1796523660566,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:00.568,1796523660568,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:00.868,1796523660868,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:00.870,1796523660870,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:01.070,1796523661070,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:01.072,1796523661072,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:01.372,1796523661372,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1678 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:01.374,1796523661374,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:01.674,1796523661674,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:01.676,1796523661676,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1808 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:01.876,1796523661876,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:01.878,1796523661878,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:02.178,1796523662178,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:02.180,1796523662180,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1820 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:02.380,1796523662380,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1677 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:02.382,1796523662382,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1821 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:02.681,1796523662681,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:21:02.682,1796523662682,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:02.883,1796523662883,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1644 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:02.885,1796523662885,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1813 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:03.186,1796523663186,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:03.188,1796523663188,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1813 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:03.489,1796523663489,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:03.491,1796523663491,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:03.691,1796523663691,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:03.692,1796523663692,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:03.996,1796523663996,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:03.998,1796523663998,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1806 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:04.200,1796523664200,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:04.202,1796523664202,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:04.502,1796523664502,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:04.503,1796523664503,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:04.707,1796523664707,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:04.708,1796523664708,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:05.010,1796523665010,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:05.011,1796523665011,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:05.217,1796523665217,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:05.219,1796523665219,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1813 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:05.518,1796523665518,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:05.519,1796523665519,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1811 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:05.820,1796523665820,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:05.821,1796523665821,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:06.022,1796523666022,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:06.023,1796523666023,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:06.325,1796523666325,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:06.326,1796523666326,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:06.526,1796523666526,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=55% (pot 1641 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:06.528,1796523666528,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:06.830,1796523666830,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:06.832,1796523666832,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:07.032,1796523667032,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=55% (pot 1669 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:07.034,1796523667034,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:07.333,1796523667333,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:07.336,1796523667336,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1812 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:07.536,1796523667536,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:07.538,1796523667538,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:07.839,1796523667839,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:07.841,1796523667841,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:08.141,1796523668141,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:08.143,1796523668143,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1815 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:08.343,1796523668343,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:08.345,1796523668345,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1814 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:08.644,1796523668644,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:08.646,1796523668646,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:08.851,1796523668851,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:08.853,1796523668853,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1803 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:09.153,1796523669153,# red=CONECTADO rssi=-44 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:09.154,1796523669154,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1803 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:09.355,1796523669355,# red=CONECTADO rssi=-44 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:09.357,1796523669357,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1813 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:09.657,1796523669657,# red=CONECTADO rssi=-44 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:09.659,1796523669659,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1816 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:09.959,1796523669959,# red=CONECTADO rssi=-44 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:09.961,1796523669961,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1813 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:10.161,1796523670161,# red=CONECTADO rssi=-44 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:10.163,1796523670163,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1810 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:10.464,1796523670464,# red=CONECTADO rssi=-57 ip=172.16.32.108 | suelo=55% (pot 1680 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:10.466,1796523670466,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1923 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:10.666,1796523670666,# red=CONECTADO rssi=-57 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:10.668,1796523670668,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1929 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:10.969,1796523670969,# red=CONECTADO rssi=-57 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:10.971,1796523670971,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1800 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:11.170,1796523671170,# red=CONECTADO rssi=-57 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:11.171,1796523671171,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1756 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:11.473,1796523671473,# red=CONECTADO rssi=-57 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:11.475,1796523671475,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1757 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:11.775,1796523671775,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:11.776,1796523671776,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1762 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:11.978,1796523671978,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:11.980,1796523671980,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1777 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:12.280,1796523672280,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:12.281,1796523672281,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1760 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:12.482,1796523672482,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1644 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:12.484,1796523672484,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1534 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:12.787,1796523672787,# red=CONECTADO rssi=-49 ip=172.16.32.108 | suelo=55% (pot 1646 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:12.788,1796523672788,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=30 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:12.989,1796523672989,# red=CONECTADO rssi=-51 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:12.991,1796523672991,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=23 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:13.291,1796523673291,# red=CONECTADO rssi=-51 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:13.293,1796523673293,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=19 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:13.594,1796523673594,# red=CONECTADO rssi=-51 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:13.595,1796523673595,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:13.800,1796523673800,# red=CONECTADO rssi=-51 ip=172.16.32.108 | suelo=54% (pot 1652 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:13.801,1796523673801,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:14.102,1796523674102,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:14.103,1796523674103,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:14.304,1796523674304,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:14.305,1796523674305,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:14.606,1796523674606,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:14.608,1796523674608,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:14.808,1796523674808,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:14.809,1796523674809,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:15.111,1796523675111,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:15.112,1796523675112,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:15.414,1796523675414,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:15.415,1796523675415,# modo=manual umbral=35 bomba=1 real=0 falla=0 ldr=14 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:15.621,1796523675621,# red=CONECTADO rssi=-50 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:15.622,1796523675622,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:15.922,1796523675922,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:15.924,1796523675924,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=11 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:16.125,1796523676125,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:16.127,1796523676127,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:16.427,1796523676427,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:16.429,1796523676429,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:16.629,1796523676629,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:16.631,1796523676631,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:16.931,1796523676931,# red=CONECTADO rssi=-48 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:16.933,1796523676933,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:17.234,1796523677234,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:17.235,1796523677235,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:17.436,1796523677436,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:17.437,1796523677437,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:17.737,1796523677737,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:17.739,1796523677739,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:17.939,1796523677939,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:17.941,1796523677941,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:18.242,1796523678242,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:18.243,1796523678243,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=12 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:18.443,1796523678443,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:18.445,1796523678445,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=10 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:18.745,1796523678745,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:18.747,1796523678747,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=14 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:19.050,1796523679050,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1637 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:19.051,1796523679051,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:19.253,1796523679253,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:19.255,1796523679255,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:19.556,1796523679556,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1657 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:19.557,1796523679557,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:19.759,1796523679759,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:19.761,1796523679761,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:20.060,1796523680060,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:20.062,1796523680062,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=12 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:20.262,1796523680262,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1613 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:20.264,1796523680264,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:20.564,1796523680564,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:20.566,1796523680566,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=14 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:20.867,1796523680867,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:20.869,1796523680869,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:21.069,1796523681069,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1658 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:21.071,1796523681071,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:21.371,1796523681371,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:21.374,1796523681374,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=14 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:21.573,1796523681573,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:21.575,1796523681575,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=11 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:21.876,1796523681876,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:21.878,1796523681878,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:22.078,1796523682078,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:22.079,1796523682079,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:22.380,1796523682380,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:22.382,1796523682382,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:22.687,1796523682687,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:22.688,1796523682688,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=8 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:22.889,1796523682889,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:22.891,1796523682891,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=20 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:23.191,1796523683191,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:23.193,1796523683193,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:23.393,1796523683393,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1669 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:23.395,1796523683395,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:23.695,1796523683695,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:23.697,1796523683697,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:23.903,1796523683903,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:23.909,1796523683909,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=14 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:24.204,1796523684204,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:24.205,1796523684205,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:24.506,1796523684506,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:24.508,1796523684508,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=13 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:24.708,1796523684708,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1657 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:24.709,1796523684709,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:25.011,1796523685011,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:25.013,1796523685013,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:25.213,1796523685213,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:25.215,1796523685215,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:25.515,1796523685515,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:25.517,1796523685517,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=16 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:25.716,1796523685716,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:25.717,1796523685717,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:26.022,1796523686022,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:26.024,1796523686024,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=9 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:26.225,1796523686225,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1640 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:26.227,1796523686227,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=12 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:26.527,1796523686527,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1637 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:26.529,1796523686529,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=152 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:26.829,1796523686829,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:26.830,1796523686830,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=185 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:27.030,1796523687030,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=54% (pot 1633 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:27.031,1796523687031,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=175 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:27.332,1796523687332,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1652 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:27.333,1796523687333,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=176 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:27.535,1796523687535,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:27.535,1796523687535,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=183 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:27.836,1796523687836,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:27.837,1796523687837,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=181 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:28.039,1796523688039,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:28.041,1796523688041,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=174 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:28.340,1796523688340,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:28.341,1796523688341,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=176 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:28.643,1796523688643,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:28.644,1796523688644,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=178 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:28.849,1796523688849,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1619 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:28.851,1796523688851,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=194 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:29.151,1796523689151,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1655 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:29.152,1796523689152,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=215 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:29.353,1796523689353,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:29.354,1796523689354,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=217 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:29.654,1796523689654,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:29.655,1796523689655,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=232 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:29.857,1796523689857,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:29.859,1796523689859,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=238 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:30.159,1796523690159,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:30.160,1796523690160,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=243 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:30.462,1796523690462,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:30.463,1796523690463,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=226 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:30.664,1796523690664,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:30.665,1796523690665,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=216 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:30.965,1796523690965,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:30.966,1796523690966,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=220 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:31.168,1796523691168,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:31.169,1796523691169,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=229 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:31.470,1796523691470,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:31.471,1796523691471,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=226 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:31.672,1796523691672,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:31.674,1796523691674,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=221 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:31.973,1796523691973,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:31.974,1796523691974,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=220 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:32.276,1796523692276,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:32.277,1796523692277,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=206 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:32.479,1796523692479,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:32.480,1796523692480,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=215 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:32.781,1796523692781,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1655 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:32.782,1796523692782,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=219 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:32.984,1796523692984,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:32.986,1796523692986,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=220 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:33.286,1796523693286,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:33.287,1796523693287,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=232 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:33.488,1796523693488,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:33.489,1796523693489,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=233 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:33.794,1796523693794,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1640 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:33.796,1796523693796,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=223 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:34.098,1796523694098,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:34.099,1796523694099,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=209 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:34.300,1796523694300,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:34.301,1796523694301,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=224 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:34.603,1796523694603,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:34.605,1796523694605,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=229 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:34.808,1796523694808,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:34.810,1796523694810,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=227 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:35.111,1796523695111,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:35.112,1796523695112,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=228 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:35.314,1796523695314,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:35.315,1796523695315,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=217 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:35.617,1796523695617,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:35.618,1796523695618,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=208 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:35.919,1796523695919,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:35.921,1796523695921,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=206 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:36.120,1796523696120,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:36.122,1796523696122,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=219 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:36.426,1796523696426,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1641 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:36.428,1796523696428,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=205 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:36.628,1796523696628,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:36.629,1796523696629,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=214 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:36.930,1796523696930,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:36.932,1796523696932,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=207 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:37.132,1796523697132,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:37.134,1796523697134,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=216 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:37.434,1796523697434,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:37.436,1796523697436,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=195 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:37.738,1796523697738,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1646 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:37.740,1796523697740,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=205 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:37.941,1796523697941,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:37.942,1796523697942,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=200 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:38.242,1796523698242,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1645 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:38.244,1796523698244,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=21 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:38.444,1796523698444,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1644 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:38.446,1796523698446,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=15 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:38.747,1796523698747,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:38.748,1796523698748,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:38.951,1796523698951,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:38.952,1796523698952,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=39 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:39.254,1796523699254,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1647 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:39.256,1796523699256,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=18 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:39.456,1796523699456,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:39.458,1796523699458,# modo=manual umbral=35 bomba=1 real=0 falla=1 ldr=17 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:39.761,1796523699761,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=54% (pot 1657 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:39.763,1796523699763,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1778 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:40.063,1796523700063,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:40.065,1796523700065,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1759 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:40.265,1796523700265,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:40.267,1796523700267,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1764 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:40.567,1796523700567,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:40.569,1796523700569,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1841 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:40.769,1796523700769,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:40.771,1796523700771,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1898 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:41.071,1796523701071,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1654 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:41.073,1796523701073,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1890 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:41.273,1796523701273,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:41.274,1796523701274,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1889 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:41.575,1796523701575,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:41.576,1796523701576,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1886 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:41.878,1796523701878,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:41.880,1796523701880,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1887 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:42.080,1796523702080,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:42.082,1796523702082,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1893 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:42.382,1796523702382,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:42.383,1796523702383,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1887 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:42.584,1796523702584,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1637 mV) temp=24.0 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:42.586,1796523702586,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1887 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:42.885,1796523702885,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:42.887,1796523702887,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1883 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:43.188,1796523703188,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:43.190,1796523703190,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1881 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:43.390,1796523703390,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:43.392,1796523703392,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1884 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:43.692,1796523703692,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:43.694,1796523703694,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1884 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:43.902,1796523703902,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:43.908,1796523703908,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1885 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:44.201,1796523704201,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:44.203,1796523704203,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:44.403,1796523704403,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:44.404,1796523704404,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:44.708,1796523704708,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:44.710,1796523704710,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:44.911,1796523704911,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:44.913,1796523704913,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:45.213,1796523705213,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:45.215,1796523705215,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:45.516,1796523705516,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:45.518,1796523705518,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:45.718,1796523705718,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:45.720,1796523705720,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:46.020,1796523706020,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:46.022,1796523706022,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:46.223,1796523706223,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:46.225,1796523706225,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:46.526,1796523706526,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:46.527,1796523706527,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:46.729,1796523706729,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=86.0 dht=ok fallosDht=9
+2026-12-05T20:21:46.730,1796523706730,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:47.033,1796523707033,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:47.035,1796523707035,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:47.235,1796523707235,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:47.237,1796523707237,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1883 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:47.538,1796523707538,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=54% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:47.540,1796523707540,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:47.841,1796523707841,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:47.842,1796523707842,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:48.042,1796523708042,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:48.044,1796523708044,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:48.344,1796523708344,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:48.345,1796523708345,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1870 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:48.546,1796523708546,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:48.548,1796523708548,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1871 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:48.852,1796523708852,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:48.854,1796523708854,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1870 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:49.054,1796523709054,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:49.056,1796523709056,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:49.356,1796523709356,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:49.357,1796523709357,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:49.658,1796523709658,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:49.659,1796523709659,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:49.859,1796523709859,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:49.860,1796523709860,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:50.162,1796523710162,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:50.164,1796523710164,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:50.364,1796523710364,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1643 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:50.366,1796523710366,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:50.666,1796523710666,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:50.668,1796523710668,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:50.868,1796523710868,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:50.870,1796523710870,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:51.170,1796523711170,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:51.172,1796523711172,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:51.472,1796523711472,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:51.473,1796523711473,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:51.674,1796523711674,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:51.676,1796523711676,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:51.976,1796523711976,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:51.978,1796523711978,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:52.179,1796523712179,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:52.180,1796523712180,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:52.481,1796523712481,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:52.483,1796523712483,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:52.684,1796523712684,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1671 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:52.686,1796523712686,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1873 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:52.987,1796523712987,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:52.989,1796523712989,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:53.289,1796523713289,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:53.290,1796523713290,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1865 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:53.491,1796523713491,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:53.493,1796523713493,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1866 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:53.798,1796523713798,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:53.798,1796523713798,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1864 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:54.001,1796523714001,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:54.002,1796523714002,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:54.303,1796523714303,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:54.304,1796523714304,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:54.505,1796523714505,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:54.507,1796523714507,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:54.808,1796523714808,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:54.809,1796523714809,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:55.011,1796523715011,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:55.013,1796523715013,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:55.313,1796523715313,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:55.315,1796523715315,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:55.616,1796523715616,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:55.617,1796523715617,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:55.819,1796523715819,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:55.820,1796523715820,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1873 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:56.122,1796523716122,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:56.124,1796523716124,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:56.324,1796523716324,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:56.325,1796523716325,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:56.626,1796523716626,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:56.627,1796523716627,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:56.829,1796523716829,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:56.831,1796523716831,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:57.133,1796523717133,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:57.135,1796523717135,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1871 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:57.436,1796523717436,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:57.438,1796523717438,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1867 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:57.638,1796523717638,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:57.640,1796523717640,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1880 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:57.939,1796523717939,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:57.941,1796523717941,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:58.142,1796523718142,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:58.143,1796523718143,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:58.444,1796523718444,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:58.446,1796523718446,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1871 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:58.746,1796523718746,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:58.750,1796523718750,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:58.951,1796523718951,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:58.953,1796523718953,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:59.254,1796523719254,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:59.255,1796523719255,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:59.456,1796523719456,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:59.457,1796523719457,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:59.758,1796523719758,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:59.759,1796523719759,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1877 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:21:59.960,1796523719960,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:21:59.962,1796523719962,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:00.263,1796523720263,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1645 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:22:00.265,1796523720265,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1867 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:00.465,1796523720465,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:22:00.467,1796523720467,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:00.768,1796523720768,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=85.0 dht=ok fallosDht=9
+2026-12-05T20:22:00.769,1796523720769,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:01.071,1796523721071,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:01.072,1796523721072,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1867 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:01.272,1796523721272,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:01.274,1796523721274,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:01.575,1796523721575,# red=CONECTADO rssi=-42 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:01.577,1796523721577,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:01.777,1796523721777,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:01.779,1796523721779,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:02.080,1796523722080,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:02.082,1796523722082,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1878 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:02.282,1796523722282,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:02.284,1796523722284,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:02.583,1796523722583,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1669 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:02.583,1796523722583,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:02.884,1796523722884,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1677 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:02.885,1796523722885,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1873 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:03.086,1796523723086,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:03.087,1796523723087,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:03.389,1796523723389,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:03.389,1796523723389,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:03.591,1796523723591,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:03.592,1796523723592,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:03.897,1796523723897,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:03.898,1796523723898,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:04.100,1796523724100,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:04.101,1796523724101,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:04.402,1796523724402,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:04.404,1796523724404,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1879 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:04.707,1796523724707,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1692 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:04.709,1796523724709,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:04.909,1796523724909,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:04.910,1796523724910,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:05.210,1796523725210,# red=CONECTADO rssi=-34 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:05.212,1796523725212,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:05.413,1796523725413,# red=CONECTADO rssi=-34 ip=172.16.32.108 | suelo=55% (pot 1665 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:05.414,1796523725414,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:05.714,1796523725714,# red=CONECTADO rssi=-34 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:05.715,1796523725715,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1867 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:05.917,1796523725917,# red=CONECTADO rssi=-34 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:05.920,1796523725920,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:06.219,1796523726219,# red=CONECTADO rssi=-34 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:06.221,1796523726221,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:06.521,1796523726521,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:06.523,1796523726523,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:06.724,1796523726724,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:06.726,1796523726726,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:07.027,1796523727027,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:07.028,1796523727028,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:07.229,1796523727229,# red=CONECTADO rssi=-36 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:07.231,1796523727231,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:07.534,1796523727534,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1655 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:07.536,1796523727536,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:07.736,1796523727736,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:07.736,1796523727736,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:08.039,1796523728039,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:08.041,1796523728041,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:08.241,1796523728241,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:08.242,1796523728242,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:08.542,1796523728542,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:08.543,1796523728543,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:08.849,1796523728849,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:08.851,1796523728851,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1864 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:09.051,1796523729051,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:09.052,1796523729052,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1867 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:09.353,1796523729353,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1660 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:09.355,1796523729355,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:09.555,1796523729555,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:09.557,1796523729557,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:09.857,1796523729857,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:09.859,1796523729859,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1866 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:10.059,1796523730059,# red=CONECTADO rssi=-35 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:10.061,1796523730061,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1867 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:10.361,1796523730361,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:10.363,1796523730363,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1873 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:10.563,1796523730563,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1647 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:10.565,1796523730565,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:10.864,1796523730864,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:10.865,1796523730865,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:11.066,1796523731066,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:11.067,1796523731067,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:11.369,1796523731369,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:11.371,1796523731371,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1873 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:11.670,1796523731670,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:11.672,1796523731672,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:11.872,1796523731872,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:11.874,1796523731874,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:12.175,1796523732175,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:12.177,1796523732177,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:12.376,1796523732376,# red=CONECTADO rssi=-37 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:12.377,1796523732377,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1876 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:12.678,1796523732678,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:12.680,1796523732680,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:12.881,1796523732881,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=55% (pot 1677 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:12.882,1796523732882,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:13.182,1796523733182,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=55% (pot 1666 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:13.183,1796523733183,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:13.486,1796523733486,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:13.486,1796523733486,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:13.687,1796523733687,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:13.689,1796523733689,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:13.994,1796523733994,# red=CONECTADO rssi=-38 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:13.995,1796523733995,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1866 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:14.195,1796523734195,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1657 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:14.196,1796523734196,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1866 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:14.498,1796523734498,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1655 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:14.499,1796523734499,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:14.705,1796523734705,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1669 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:14.707,1796523734707,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:15.008,1796523735008,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:15.010,1796523735010,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1874 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:15.209,1796523735209,# red=CONECTADO rssi=-41 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:15.210,1796523735210,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:15.512,1796523735512,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:15.514,1796523735514,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:15.813,1796523735813,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:15.815,1796523735815,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:16.016,1796523736016,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:16.017,1796523736017,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:16.318,1796523736318,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:16.320,1796523736320,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:16.521,1796523736521,# red=CONECTADO rssi=-47 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:16.522,1796523736522,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1875 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:16.823,1796523736823,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:16.825,1796523736825,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1865 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:17.025,1796523737025,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1659 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:17.027,1796523737027,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1865 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:17.327,1796523737327,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1671 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:17.329,1796523737329,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1873 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:17.633,1796523737633,# red=CONECTADO rssi=-45 ip=172.16.32.108 | suelo=55% (pot 1658 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:17.635,1796523737635,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1865 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:17.836,1796523737836,# red=CONECTADO rssi=-46 ip=172.16.32.108 | suelo=55% (pot 1678 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:17.838,1796523737838,# modo=manual umbral=35 bomba=1 real=1 falla=0 ldr=1864 mV (umbral 875) periodo=5s pendientes=0
+2026-12-05T20:22:18.837,1796523738837,"M,P03_fin"
+2026-12-05T20:22:29.662,1796523749662,# red=CONECTADO rssi=-44 ip=172.16.32.108 | suelo=54% (pot 1643 mV) temp=24.1 hAire=84.0 dht=ok fallosDht=9
+2026-12-05T20:22:29.664,1796523749664,# modo=auto umbral=35 bomba=0 real=0 falla=0 ldr=17 mV (umbral 875) periodo=5s pendientes=0
