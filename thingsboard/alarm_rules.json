@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Suelo critico",
+    "type": "ALARM",
+    "configuration": {
+      "type": "ALARM",
+      "output": null,
+      "arguments": {
+        "humedadSuelo": {
+          "refEntityKey": {
+            "key": "humedadSuelo",
+            "type": "TS_LATEST"
+          },
+          "defaultValue": ""
+        }
+      },
+      "createRules": {
+        "CRITICAL": {
+          "condition": {
+            "type": "SIMPLE",
+            "expression": {
+              "type": "SIMPLE",
+              "filters": [
+                {
+                  "argument": "humedadSuelo",
+                  "valueType": "NUMERIC",
+                  "operation": "AND",
+                  "predicates": [
+                    {
+                      "type": "NUMERIC",
+                      "operation": "LESS",
+                      "value": {
+                        "staticValue": 20,
+                        "dynamicValueArgument": null
+                      }
+                    }
+                  ]
+                }
+              ],
+              "operation": "AND"
+            },
+            "schedule": null
+          },
+          "alarmDetails": null,
+          "dashboardId": null
+        }
+      },
+      "clearRule": {
+        "condition": {
+          "type": "SIMPLE",
+          "expression": {
+            "type": "SIMPLE",
+            "filters": [
+              {
+                "argument": "humedadSuelo",
+                "valueType": "NUMERIC",
+                "operation": "AND",
+                "predicates": [
+                  {
+                    "type": "NUMERIC",
+                    "operation": "GREATER",
+                    "value": {
+                      "staticValue": 30,
+                      "dynamicValueArgument": null
+                    }
+                  }
+                ]
+              }
+            ],
+            "operation": "AND"
+          },
+          "schedule": null
+        },
+        "alarmDetails": null,
+        "dashboardId": null
+      },
+      "propagate": false,
+      "propagateToOwner": false,
+      "propagateToOwnerHierarchy": false,
+      "propagateToTenant": false,
+      "propagateRelationTypes": null
+    }
+  },
+  {
+    "name": "Estres termico",
+    "type": "ALARM",
+    "configuration": {
+      "type": "ALARM",
+      "output": null,
+      "arguments": {
+        "temperatura": {
+          "refEntityKey": {
+            "key": "temperatura",
+            "type": "TS_LATEST"
+          },
+          "defaultValue": ""
+        }
+      },
+      "createRules": {
+        "MAJOR": {
+          "condition": {
+            "type": "DURATION",
+            "expression": {
+              "type": "SIMPLE",
+              "filters": [
+                {
+                  "argument": "temperatura",
+                  "valueType": "NUMERIC",
+                  "operation": "AND",
+                  "predicates": [
+                    {
+                      "type": "NUMERIC",
+                      "operation": "GREATER",
+                      "value": {
+                        "staticValue": 30,
+                        "dynamicValueArgument": null
+                      }
+                    }
+                  ]
+                }
+              ],
+              "operation": "AND"
+            },
+            "schedule": null,
+            "unit": "SECONDS",
+            "value": {
+              "staticValue": 10,
+              "dynamicValueArgument": null
+            }
+          },
+          "alarmDetails": null,
+          "dashboardId": null
+        }
+      },
+      "clearRule": {
+        "condition": {
+          "type": "SIMPLE",
+          "expression": {
+            "type": "SIMPLE",
+            "filters": [
+              {
+                "argument": "temperatura",
+                "valueType": "NUMERIC",
+                "operation": "AND",
+                "predicates": [
+                  {
+                    "type": "NUMERIC",
+                    "operation": "LESS",
+                    "value": {
+                      "staticValue": 28,
+                      "dynamicValueArgument": null
+                    }
+                  }
+                ]
+              }
+            ],
+            "operation": "AND"
+          },
+          "schedule": null
+        },
+        "alarmDetails": null,
+        "dashboardId": null
+      },
+      "propagate": false,
+      "propagateToOwner": false,
+      "propagateToOwnerHierarchy": false,
+      "propagateToTenant": false,
+      "propagateRelationTypes": null
+    }
+  },
+  {
+    "name": "Falla de actuador",
+    "type": "ALARM",
+    "configuration": {
+      "type": "ALARM",
+      "output": null,
+      "arguments": {
+        "fallaBomba": {
+          "refEntityKey": {
+            "key": "fallaBomba",
+            "type": "TS_LATEST"
+          },
+          "defaultValue": ""
+        }
+      },
+      "createRules": {
+        "CRITICAL": {
+          "condition": {
+            "type": "SIMPLE",
+            "expression": {
+              "type": "SIMPLE",
+              "filters": [
+                {
+                  "argument": "fallaBomba",
+                  "valueType": "BOOLEAN",
+                  "operation": "AND",
+                  "predicates": [
+                    {
+                      "type": "BOOLEAN",
+                      "operation": "EQUAL",
+                      "value": {
+                        "staticValue": true,
+                        "dynamicValueArgument": null
+                      }
+                    }
+                  ]
+                }
+              ],
+              "operation": "AND"
+            },
+            "schedule": null
+          },
+          "alarmDetails": null,
+          "dashboardId": null
+        }
+      },
+      "clearRule": {
+        "condition": {
+          "type": "SIMPLE",
+          "expression": {
+            "type": "SIMPLE",
+            "filters": [
+              {
+                "argument": "fallaBomba",
+                "valueType": "BOOLEAN",
+                "operation": "AND",
+                "predicates": [
+                  {
+                    "type": "BOOLEAN",
+                    "operation": "EQUAL",
+                    "value": {
+                      "staticValue": false,
+                      "dynamicValueArgument": null
+                    }
+                  }
+                ]
+              }
+            ],
+            "operation": "AND"
+          },
+          "schedule": null
+        },
+        "alarmDetails": null,
+        "dashboardId": null
+      },
+      "propagate": false,
+      "propagateToOwner": false,
+      "propagateToOwnerHierarchy": false,
+      "propagateToTenant": false,
+      "propagateRelationTypes": null
+    }
+  },
+  {
+    "name": "Nodo sin conexion",
+    "type": "ALARM",
+    "configuration": {
+      "type": "ALARM",
+      "output": null,
+      "arguments": {
+        "active": {
+          "refEntityKey": {
+            "key": "active",
+            "type": "ATTRIBUTE",
+            "scope": "SERVER_SCOPE"
+          },
+          "defaultValue": ""
+        }
+      },
+      "createRules": {
+        "WARNING": {
+          "condition": {
+            "type": "SIMPLE",
+            "expression": {
+              "type": "SIMPLE",
+              "filters": [
+                {
+                  "argument": "active",
+                  "valueType": "BOOLEAN",
+                  "operation": "AND",
+                  "predicates": [
+                    {
+                      "type": "BOOLEAN",
+                      "operation": "EQUAL",
+                      "value": {
+                        "staticValue": false,
+                        "dynamicValueArgument": null
+                      }
+                    }
+                  ]
+                }
+              ],
+              "operation": "AND"
+            },
+            "schedule": null
+          },
+          "alarmDetails": null,
+          "dashboardId": null
+        }
+      },
+      "clearRule": {
+        "condition": {
+          "type": "SIMPLE",
+          "expression": {
+            "type": "SIMPLE",
+            "filters": [
+              {
+                "argument": "active",
+                "valueType": "BOOLEAN",
+                "operation": "AND",
+                "predicates": [
+                  {
+                    "type": "BOOLEAN",
+                    "operation": "EQUAL",
+                    "value": {
+                      "staticValue": true,
+                      "dynamicValueArgument": null
+                    }
+                  }
+                ]
+              }
+            ],
+            "operation": "AND"
+          },
+          "schedule": null
+        },
+        "alarmDetails": null,
+        "dashboardId": null
+      },
+      "propagate": false,
+      "propagateToOwner": false,
+      "propagateToOwnerHierarchy": false,
+      "propagateToTenant": false,
+      "propagateRelationTypes": null
+    }
+  }
+]

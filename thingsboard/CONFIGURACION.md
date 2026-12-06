@@ -4,19 +4,9 @@ Todo se hace desde el navegador en <https://thingsboard.cloud> y toma unos 30 mi
 
 Los nombres de los menús pueden variar un poco entre versiones de ThingsBoard; los campos son los mismos.
 
-## 1. Perfil de dispositivo con las alarmas
+## 1. Perfil de dispositivo
 
-**Perfiles → Perfiles de dispositivo → +** → nombre `Riego IoT` → pestaña **Reglas de alarma** → **Agregar regla de alarma** para cada fila:
-
-| Tipo de alarma | Condición de creación | Severidad | Condición de limpieza |
-| --- | --- | --- | --- |
-| `Suelo critico` | Serie de tiempo `humedadSuelo` (numérico) **menor que** 20 | Crítica | `humedadSuelo` **mayor que** 30 |
-| `Estres termico` | Serie de tiempo `temperatura` (numérico) **mayor que** 30, tipo de condición **Duración: 10 segundos** | Mayor | `temperatura` **menor que** 28 |
-| `Falla de actuador` | Serie de tiempo `fallaBomba` (booleano) **igual a** verdadero | Crítica | `fallaBomba` **igual a** falso |
-| `Nodo sin conexion` | Atributo `active` (booleano) **igual a** falso | Advertencia | `active` **igual a** verdadero |
-
-- El umbral de 30 °C es el de la demostración; para la operación normal se puede subir a 35 °C.
-- `active` es un atributo de servidor que ThingsBoard mantiene solo. Con el paso 2, el nodo se marca inactivo 60 s después de dejar de enviar datos; ThingsBoard lo revisa cada 60 s, así que la alarma tarda entre 1 y 2 minutos. No aparece en el corte de 30 s de la demo, solo en la prueba P-07 (3 min).
+**Perfiles → Perfiles de dispositivo → +** → nombre `Riego IoT` (o **Importar** `device_profile.json`). En ThingsBoard 4.4 las alarmas ya no se definen en el perfil, sino en **Alarm rules** (paso 3).
 
 ## 2. Dispositivo
 
@@ -25,7 +15,22 @@ Los nombres de los menús pueden variar un poco entre versiones de ThingsBoard; 
 3. Pestaña **Atributos → Atributos de servidor → +**: clave `inactivityTimeout`, tipo entero, valor `60000`.
 4. Anote el **ID del dispositivo** (botón "Copiar ID"): lo usan los scripts de `mediciones/`.
 
-## 3. Dashboard
+## 3. Reglas de alarma
+
+**Alarms → Alarm rules → +**, una regla por fila, aplicada al perfil `Riego IoT`. Cada regla declara un argumento (la clave que evalúa), la condición de creación con su severidad y la condición de limpieza. La exportación de referencia es `alarm_rules.json`.
+
+| Regla | Argumento | Creación | Severidad | Limpieza |
+| --- | --- | --- | --- | --- |
+| `Suelo critico` | `humedadSuelo` (última telemetría) | menor que 20 | Crítica | mayor que 30 |
+| `Estres termico` | `temperatura` (última telemetría) | mayor que 30 durante 10 s | Mayor | menor que 28 |
+| `Falla de actuador` | `fallaBomba` (última telemetría) | igual a verdadero | Crítica | igual a falso |
+| `Nodo sin conexion` | `active` (atributo de servidor) | igual a falso | Advertencia | igual a verdadero |
+
+- El umbral de 30 °C es el de la demostración; para la operación normal se puede subir a 35 °C.
+- `active` es un atributo de servidor que ThingsBoard mantiene solo. Con `inactivityTimeout` = 60 s, el nodo se marca inactivo 60 s después de dejar de enviar datos; ThingsBoard lo revisa cada 60 s, así que la alarma tarda entre 1 y 2 minutos. No aparece en un corte de 30 s, solo en cortes largos como el de P-07 (3 min).
+- Una alarma limpiada no se borra: queda con estado *Cleared* hasta que alguien la reconoce (*Acknowledge*).
+
+## 4. Dashboard
 
 **Dashboards → + → Crear nuevo dashboard** → `Riego inteligente · Huerta 1`. Agregue estos widgets, todos con la fuente de datos `riego-huerta-1`:
 
@@ -40,11 +45,11 @@ Los nombres de los menús pueden variar un poco entre versiones de ThingsBoard; 
 | Deslizador (*Control widgets → Slider*) | RPC | Método: `setUmbral`; mínimo 5, máximo 90, paso 1; valor inicial desde el atributo de cliente `umbral` |
 | 2 botones de comando (*Control widgets → Command button*) | RPC | Método `setModo`, parámetros `"auto"` y `"manual"` |
 | Tabla de atributos (*Cards → Attributes card*) | `modo`, `umbral`, `periodo`, `rssi`, `pendientes`, `perdidas`, `active` | Estado del nodo |
-| Tabla de alarmas (*Alarm widgets*) | Alarmas del dispositivo | Activas, últimas 24 h |
+| Tabla de alarmas (*Alarm widgets*) | Alarmas del dispositivo | Cualquier estado (las limpiadas quedan como *Cleared*); filtrar por *Active* para ver solo las vigentes |
 
-Al terminar: **Exportar dashboard** (menú ⋮) y guarde el `.json` en esta carpeta como `dashboard.json`. Haga lo mismo con el perfil (**Exportar perfil de dispositivo**) como `device_profile.json`. Así quedan en el repositorio para el E2.
+Al terminar: **Exportar dashboard** (menú ⋮) y guarde el `.json` en esta carpeta como `dashboard.json`. Haga lo mismo con el perfil (**Exportar perfil de dispositivo**) como `device_profile.json` y con las reglas de alarma como `alarm_rules.json`.
 
-## 4. Métodos RPC que entiende el firmware
+## 5. Métodos RPC que entiende el firmware
 
 | Método | Parámetro | Efecto |
 | --- | --- | --- |
@@ -57,7 +62,7 @@ Al terminar: **Exportar dashboard** (menú ⋮) y guarde el `.json` en esta carp
 
 `setPeriodo` se puede enviar desde el widget **RPC debug terminal** (*Control widgets*) escribiendo `setPeriodo 1`.
 
-## 5. Cuidar la cuota del plan gratuito
+## 6. Cuidar la cuota del plan gratuito
 
 El plan gratuito permite 1 millón de puntos al mes; cada par clave-valor cuenta como un punto.
 
