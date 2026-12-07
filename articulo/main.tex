@@ -1,0 +1,250 @@
+% =====================================================================
+%  Artículo IEEE (E3) — III Proyecto, EL5841 Taller de Sistemas Embebidos
+%  Compilar: pdflatex main && pdflatex main   (o en Overleaf)
+%
+%  Los números marcados con \Res... salen de resultados.tex, que genera
+%  mediciones/scripts/analizar.py. Los demás datos vienen de
+%  docs/RESULTADOS_PRUEBAS.md (pruebas del 2026-12-05).
+% =====================================================================
+\documentclass[conference]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{cite}
+\usepackage{url}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,calc}
+
+% ---- Resultados: valores por defecto, reemplazados por resultados.tex ----
+\newcommand{\ResJitterMaxMs}{--}\newcommand{\ResJitterPnoventaynueveMs}{--}
+\newcommand{\ResJitterMedioUs}{--}\newcommand{\ResActivacionesA}{--}
+\newcommand{\ResWcetADhtMs}{--}\newcommand{\ResWcetASinDhtMs}{--}
+\newcommand{\ResIntentoMaxMs}{--}\newcommand{\ResReconexMaxS}{--}
+\newcommand{\ResReconexMediaS}{--}\newcommand{\ResCortes}{--}
+\newcommand{\ResDeteccionMediaS}{--}\newcommand{\ResPilaMaxPct}{--}
+\newcommand{\ResHeapMinKB}{--}\newcommand{\ResPerdidasCola}{--}
+\newcommand{\ResPerdidasRespaldo}{--}\newcommand{\ResFallosMutex}{--}
+\newcommand{\ResRpcPcincuentaMs}{--}\newcommand{\ResRpcPnoventaycincoMs}{--}
+\newcommand{\ResRpcMaxMs}{--}\newcommand{\ResRpcN}{--}
+\newcommand{\ResMuestrasPerdidas}{--}
+\IfFileExists{resultados.tex}{\input{resultados.tex}}{}
+
+% Busca la figura en ../mediciones/figuras (repo) o en figuras/ (Overleaf)
+\newcommand{\figura}[2]{%
+  \IfFileExists{../mediciones/figuras/#1}%
+    {\includegraphics[width=#2]{../mediciones/figuras/#1}}%
+    {\IfFileExists{figuras/#1}%
+      {\includegraphics[width=#2]{figuras/#1}}%
+      {\fbox{\parbox{0.9\columnwidth}{\centering\vspace{8mm}\textcolor{red}{Figura faltante:\\ \texttt{\detokenize{#1}}}\vspace{8mm}}}}}}
+
+\tikzset{
+  caja/.style={draw, rounded corners=2pt, align=center, font=\scriptsize,
+               minimum height=7mm, inner sep=2pt, fill=white},
+  flecha/.style={-{Stealth[length=1.6mm]}, thick},
+  etq/.style={font=\tiny, inner sep=1pt}
+}
+
+\begin{document}
+
+\title{Sistema de riego inteligente edge-to-cloud con FreeRTOS sobre ESP32-C3 y ThingsBoard, tolerante a fallos de red}
+
+\author{\IEEEauthorblockN{Luis Diego García Rojas y José Eduardo Tencio Solano}
+\IEEEauthorblockA{Escuela de Ingeniería Electrónica, Instituto Tecnológico de Costa Rica\\
+Cartago, Costa Rica}}
+
+\maketitle
+
+\begin{abstract}
+El riego por horario fijo desperdicia agua en regiones con escasez hídrica como el corredor seco de Guanacaste, Costa Rica. Se presenta un nodo de riego \emph{edge-to-cloud}, alineado con la meta 6.4 de los Objetivos de Desarrollo Sostenible, que decide el riego localmente sobre una ESP32-C3 de un solo núcleo con FreeRTOS y se supervisa y controla desde ThingsBoard mediante MQTT. El firmware se organiza en cinco tareas con prioridades fijas que se comunican por colas y protegen sus recursos con mutex, y un mecanismo de almacenamiento y reenvío con marcas de tiempo conserva la telemetría durante los cortes de red. En \ResActivacionesA{} activaciones medidas, el percentil 99 del jitter de la tarea crítica fue de \ResJitterPnoventaynueveMs~ms; solo dos eventos, ambos durante transiciones del Wi-Fi, superaron el límite de 5~ms. La latencia de ida y vuelta de los comandos remotos tuvo un percentil 95 de \ResRpcPnoventaycincoMs~ms y el nodo se reconectó en \ResReconexMediaS~s en promedio tras restablecerse la red, sin reinicio manual.
+\end{abstract}
+
+\begin{IEEEkeywords}
+FreeRTOS, IoT, ESP32-C3, MQTT, ThingsBoard, riego inteligente, sistemas de tiempo real, tolerancia a fallos.
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Introducción}
+El acceso al agua es uno de los retos de calidad de vida más relevantes en Costa Rica. En el corredor seco centroamericano, que incluye buena parte de Guanacaste, las sequías recurrentes afectan a los pequeños productores, y el riego es una de las principales herramientas de adaptación~\cite{fao-corredor,gwp-agenda}. Sin embargo, el riego por horario fijo aplica agua aunque el suelo ya esté húmedo.
+
+La meta 6.4 de los Objetivos de Desarrollo Sostenible (ODS) busca aumentar considerablemente el uso eficiente de los recursos hídricos~\cite{onu-ods6}. Medir la humedad del suelo en tiempo real y regar solo cuando hace falta contribuye directamente a esa meta. Para que una solución así sea confiable en el campo, la decisión de riego debe tomarse en el propio nodo (\emph{edge}), mientras la nube se encarga de la supervisión, el historial y el control remoto~\cite{shi-edge}. La conectividad rural es intermitente, por lo que el nodo debe seguir operando sin red y recuperar la telemetría al reconectarse.
+
+Este trabajo presenta un nodo de riego basado en una ESP32-C3 con FreeRTOS, integrado en ambos sentidos con ThingsBoard. Sus aportes son: (i) una arquitectura de cinco tareas con prioridades fijas, colas y mutex cuya planificabilidad se verifica analíticamente; (ii) un mecanismo de reconexión asíncrona y de almacenamiento y reenvío que evita huecos en la telemetría; y (iii) una evaluación experimental del determinismo de la tarea crítica en un procesador de un solo núcleo compartido con la pila de red, en presencia de carga de red y de cortes de conectividad.
+
+% =====================================================================
+\section{Trabajos relacionados}
+García \emph{et al.}~\cite{garcia-riego} revisan los sistemas de riego basados en IoT y destacan la medición de la humedad del suelo como la variable principal para decidir el riego. Obaideen \emph{et al.}~\cite{obaideen-riego} reportan ahorros de agua importantes en sistemas inteligentes frente al riego convencional. Gutiérrez \emph{et al.}~\cite{gutierrez-riego} mostraron un sistema de riego automatizado con una red inalámbrica de sensores y GPRS que reducía el consumo de agua con respecto al riego tradicional.
+
+En cuanto a la comunicación, MQTT es uno de los protocolos más usados en IoT por su bajo consumo de ancho de banda y su modelo de publicación y suscripción~\cite{alfuqaha-iot,mqtt311}. La mayoría de los prototipos académicos, sin embargo, usan un lazo secuencial sin sistema operativo y no reportan el comportamiento temporal del nodo ante fallos de red. Este trabajo se diferencia por usar un RTOS con prioridades fijas, verificar la planificabilidad~\cite{liu-layland,joseph-pandya,audsley} y medir el determinismo de la tarea crítica durante cortes de conectividad.
+
+% =====================================================================
+\section{Diseño del sistema}
+
+\subsection{Arquitectura general}
+La Fig.~\ref{fig:arquitectura} resume el sistema. El nodo mide la humedad del suelo y la temperatura, decide el riego y acciona la bomba; la telemetría viaja por MQTT a ThingsBoard, que almacena el historial, evalúa alarmas y envía comandos remotos (RPC) al nodo.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=4mm and 6mm]
+  \node[caja] (sen) {Sensores\\DHT11, potenc.};
+  \node[caja, right=of sen, fill=blue!8, minimum width=17mm] (esp) {ESP32-C3\\FreeRTOS\\5 tareas};
+  \node[caja, right=9mm of esp] (tb) {ThingsBoard\\panel, alarmas};
+  \node[caja, below=of esp] (act) {Bomba (LED)\\+ LDR};
+  \node[caja, below=of sen] (bot) {Botón\\(ISR)};
+  \node[caja, below=of tb] (op) {Operador\\navegador};
+  \draw[flecha] (sen) -- (esp);
+  \draw[flecha] ([yshift=1.5mm]esp.east) -- node[etq, above]{MQTT} ([yshift=1.5mm]tb.west);
+  \draw[flecha] ([yshift=-1.5mm]tb.west) -- node[etq, below]{RPC} ([yshift=-1.5mm]esp.east);
+  \draw[flecha] ([xshift=-2mm]esp.south) -- ([xshift=-2mm]act.north);
+  \draw[flecha] ([xshift=2mm]act.north) -- ([xshift=2mm]esp.south);
+  \draw[flecha] (bot) -- (esp);
+  \draw[flecha, {Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}] (tb) -- (op);
+\end{tikzpicture}
+\caption{Arquitectura \emph{edge-to-cloud}: el riego se decide en el nodo y la nube supervisa y controla.}
+\label{fig:arquitectura}
+\end{figure}
+
+\subsection{Hardware}
+Se usa una ESP32-C3 Super Mini: un núcleo RISC-V de 32 bits a 160~MHz, unos 400~KB de SRAM y Wi-Fi de 2,4~GHz~\cite{esp32c3}. La humedad del suelo se emula con un potenciómetro, calibrado entre 130 y 2900~mV, lo que permite forzar condiciones de prueba; la temperatura y la humedad del aire se miden con un DHT11 ($\pm$2~°C, $\pm$5~\%). La bomba se representa con un LED, y una fotorresistencia (LDR) frente a él mide el \emph{efecto} del actuador, no la orden, para detectar fallas. Un pulsador conectado a una interrupción permite cambiar el modo localmente.
+
+Con un solo núcleo, la pila de red comparte el procesador con la aplicación. El determinismo de la tarea crítica depende entonces únicamente de las prioridades del planificador, que es precisamente lo que se evalúa.
+
+\subsection{Firmware en FreeRTOS}
+El firmware se desarrolló con el núcleo Arduino-ESP32, que usa el FreeRTOS de ESP-IDF con un tick de 1~ms~\cite{freertos}. La tarea \texttt{loopTask} de Arduino se elimina al final de \texttt{setup()}, de modo que el sistema queda formado solo por las tareas de la Tabla~\ref{tab:tareas}.
+
+\begin{table}[t]
+\caption{Tareas, prioridades y análisis de tiempo de respuesta}
+\label{tab:tareas}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcrrr@{}}
+\toprule
+Tarea & Activación & Prio. & $C$ (ms) & $T$ (ms) & $R$ (ms)\\
+\midrule
+A Sensores      & periódica      & 5 & 6   & 1000 & 26\textsuperscript{*}\\
+B Control       & cola / 100 ms  & 4 & 1   & 100  & 7\\
+E Botón         & semáforo (ISR) & 3 & 0,1 & 200  & 7,1\\
+D Respaldo      & cola           & 2 & 0,1 & 1000 & 7,2\\
+C Comunicación  & ciclo 100 ms   & 1 & 20  & 100  & 27,2\\
+\bottomrule
+\end{tabular}
+
+\vspace{1mm}{\scriptsize\textsuperscript{*}Incluye 20 ms de suspensión en la señal de inicio del DHT11.}
+\end{table}
+
+La tarea A muestrea los sensores con \texttt{vTaskDelayUntil}, no toma mutex ni imprime, y envía cada muestra sin esperar (\texttt{xQueueSend} con tiempo de espera cero) a la tarea B por una cola de un elemento que se sobrescribe y a la tarea C por una cola de 20 elementos. La tarea B es la única dueña del actuador: aplica un control con histéresis de 5~\%, ejecuta los comandos que llegan por la cola \texttt{qComandos} (desde los RPC o desde el botón) y declara una falla si la orden y la lectura de la LDR difieren por más de 3~s. La interrupción del botón solo entrega un semáforo binario a la tarea E, que aplica el antirrebote. La tarea C, de menor prioridad, es la única que usa la red.
+
+El DHT11 se lee con una rutina propia. La biblioteca habitual espera cada pulso con las interrupciones desactivadas y sin un límite de tiempo efectivo; en las pruebas, un falso contacto del sensor las mantuvo desactivadas lo suficiente para que el \emph{watchdog} de interrupciones reiniciara el chip. La rutina propia genera la señal de inicio de 20~ms con \texttt{vTaskDelay}, cediendo el procesador, limita cada nivel de la trama a 150~\textmu s y descarta la lectura ante el primer error, de modo que las interrupciones quedan desactivadas a lo sumo unos 5~ms.
+
+Los recursos compartidos (configuración, buffer de respaldo y puerto serie) se protegen con mutex, que en FreeRTOS aplican herencia de prioridad y evitan la inversión de prioridades. Todas las esperas por un mutex tienen un tiempo límite, se respeta un orden global de bloqueo y nunca se publica por la red con un mutex tomado, lo que descarta interbloqueos.
+
+Como las prioridades se asignan por criticidad y no por periodo, la cota de Liu y Layland~\cite{liu-layland} no aplica. La planificabilidad se verifica con el análisis de tiempo de respuesta~\cite{joseph-pandya,audsley}:
+\begin{equation}
+R_i = C_i + \sum_{j \in hp(i)} \left\lceil \frac{R_i}{T_j} \right\rceil C_j ,
+\end{equation}
+donde $C_i$ es el tiempo de cómputo en el peor caso y $hp(i)$ es el conjunto de tareas de mayor prioridad. Para la tarea A, $C$ es el tiempo de procesador; los 20~ms de suspensión del DHT11 alargan su respuesta, pero no consumen procesador ni retrasan a las demás tareas más allá de una activación por periodo. Todas cumplen $R_i \le D_i = T_i$ (Tabla~\ref{tab:tareas}). El análisis no incluye las tareas internas de Wi-Fi (prioridad 23) y TCP/IP (prioridad 18), cuyo efecto se mide experimentalmente.
+
+Las escrituras en la memoria flash (NVS) desactivan la caché y, con un solo núcleo, detienen a todas las tareas. Por eso el umbral solo se guarda cuando lleva 3~s sin cambiar.
+
+\subsection{Comunicación y tolerancia a fallos de red}
+El nodo publica JSON por MQTT sobre TCP~\cite{mqtt311} en la API de dispositivos de ThingsBoard~\cite{tb-mqtt}. Para no agotar la cuota del plan gratuito, solo las variables analógicas se publican periódicamente; los estados de la bomba se publican al cambiar y la configuración se envía como atributos.
+
+La tarea C implementa una máquina de estados (sin Wi-Fi, sin MQTT, conectado) y avanza un paso por ciclo de 100~ms, sin bucles de espera indefinidos. Los intentos de conexión se repiten cada 5~s con tiempos límite de 2~s, la dirección del servidor se resuelve una sola vez y, si el Wi-Fi no se recupera en 15~s, se reinicia la asociación. Mientras no hay conexión, las muestras pasan por la cola \texttt{qRespaldo} a la tarea D, que las guarda en un buffer circular de 120 posiciones. Además, la tarea C conserva las últimas 15 muestras publicadas y las reenvía al detectar un corte, porque entre el corte real y su detección la biblioteca MQTT puede aceptar publicaciones que nunca llegan. Como cada muestra lleva su marca de tiempo (NTP), ThingsBoard las ubica en su instante original. Al reconectar, el respaldo se reenvía en lotes de 10 muestras, uno por segundo: en las pruebas, ráfagas más rápidas hicieron que ThingsBoard Cloud cerrara la sesión y descartara datos.
+
+% =====================================================================
+\section{Metodología experimental}
+Las pruebas se hicieron sobre el montaje físico, con la placa conectada a la zona Wi-Fi de un teléfono celular y a ThingsBoard Cloud. La tarea A registra en un anillo, sin bloquearse, el instante de cada activación y su duración; la tarea C los envía por el puerto serie a un registrador en la PC, que agrega la hora de la PC y marcas manuales para delimitar cada prueba. Se midió: (i) el jitter de activación de A durante 10~min con publicación cada 5~s y 10~min con publicación cada 1~s; (ii) la latencia de ida y vuelta de \ResRpcN{} comandos RPC desde la API REST de ThingsBoard; (iii) la detección, la reconexión y los huecos en la serie almacenada en dos rondas de cortes manuales del punto de acceso (de 9 a 179~s), antes y después de ajustar el reenvío del respaldo; y (iv) la pila, la memoria y las pérdidas durante una hora de operación continua. También se verificaron el riego automático con histéresis, la detección de fallas del actuador, el botón y la conservación del umbral tras un reinicio. En total se registraron \ResActivacionesA{} activaciones de la tarea A.
+
+% =====================================================================
+\section{Resultados y discusión}
+
+\begin{table}[t]
+\caption{Resultados frente a los requerimientos}
+\label{tab:resultados}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Métrica & Medido & Requerimiento\\
+\midrule
+Jitter de A, p99 / máximo      & \ResJitterPnoventaynueveMs{} / \ResJitterMaxMs~ms & $\le$ 5 ms\\
+Activaciones de A $>$ 5 ms      & 4 de \ResActivacionesA{}     & 0\\
+Latencia RPC, p50 / p95         & \ResRpcPcincuentaMs{} / \ResRpcPnoventaycincoMs~ms & p95 $<$ 1000 ms\\
+Reconexión, media / máx.        & \ResReconexMediaS{} / 14,9~s           & $\le$ 15 s\\
+Bloqueo máx. de C por intento   & \ResIntentoMaxMs~ms                      & $\le$ 3000 ms\\
+Pérdidas en cortes (corregido)  & 0 (80 y 120 pendientes)                & 0\\
+Uso máximo de pila              & \ResPilaMaxPct~\%                        & $\le$ 75 \%\\
+Heap libre mínimo               & \ResHeapMinKB~KB                         & $>$ 50 KB\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+La Tabla~\ref{tab:resultados} resume los resultados. La Fig.~\ref{fig:jitter} muestra, para cada condición, la fracción de activaciones de la tarea A cuyo jitter supera cada valor. Sin cortes de red, ninguna activación superó 1~ms con publicación cada 5~s (máximo 0,94~ms) ni cada 1~s (máximo 0,77~ms), y en la hora de operación continua el máximo fue de 2,16~ms en 3601 activaciones. Publicar cada segundo no aumentó el jitter de forma apreciable. Los únicos casos fuera del límite de 5~ms fueron dos eventos durante los cortes, de 30,7 y 7,8~ms, que coincidieron con la desconexión y la reconexión del Wi-Fi. Cada evento produce dos activaciones fuera de rango, una tardía y la siguiente adelantada, porque \texttt{vTaskDelayUntil} compensa el retraso: el periodo medio se mantiene en 1~s y no se pierden muestras. La causa es que las tareas internas del controlador Wi-Fi y de TCP/IP tienen más prioridad que cualquier tarea de la aplicación y, con un solo núcleo, comparten el procesador con ella.
+
+\begin{figure}[t]
+\centering
+\figura{jitter_excedencia.png}{\columnwidth}
+\caption{Fracción de activaciones de la tarea A con $|$jitter$|$ mayor o igual que cada valor, por condición de prueba (ejes logarítmicos).}
+\label{fig:jitter}
+\end{figure}
+
+La duración de cada activación de A fue de 0,74~ms en promedio sin lectura del DHT11 y de 24,2~ms con ella (máximo 25,8~ms), de los cuales 20~ms son la señal de inicio, con la tarea suspendida. El tiempo de procesador queda así cerca de los 6~ms supuestos en el análisis. Durante los cortes de red la duración llegó a \ResWcetADhtMs~ms, por las mismas interrupciones de las tareas de red.
+
+La latencia de ida y vuelta de los RPC tuvo una mediana de \ResRpcPcincuentaMs~ms y un percentil 95 de \ResRpcPnoventaycincoMs~ms (Fig.~\ref{fig:rpc}). Como incluye el trayecto PC--nube--nodo--nube--PC, es una cota superior de la latencia entre la nube y el nodo; la atención del comando dentro de la placa tomó entre 2 y 4~ms, así que casi toda la latencia corresponde a la red y a la plataforma.
+
+\begin{figure}[t]
+\centering
+\figura{rpc_latencia.png}{0.85\columnwidth}
+\caption{Latencia de ida y vuelta de \ResRpcN{} comandos RPC; la línea discontinua marca el límite de 1~s.}
+\label{fig:rpc}
+\end{figure}
+
+El nodo detectó los cortes en \ResDeteccionMediaS~s en promedio y, en \ResCortes{} cortes medidos con marcas, se reconectó a ThingsBoard en \ResReconexMediaS~s en promedio (máximo \ResReconexMaxS~s) después de volver la red, sin reinicio manual. Un caso tardó 14,9~s, dentro del límite por poco margen: la red reapareció justo después de que el firmware reiniciara la asociación Wi-Fi, que se repite cada 15~s mientras no hay conexión. Los intentos de conexión bloquearon a la tarea C a lo sumo \ResIntentoMaxMs~ms, sin efecto sobre las tareas A y B.
+
+En la primera ronda de cortes, todos los cortes con 50 o más muestras pendientes perdieron entre 10 y 26 muestras en el servidor. El firmware reenviaba entonces un lote cada 100~ms, unos 150 datos por segundo; ThingsBoard Cloud cerró la sesión tras recibir parte de la ráfaga, y como la biblioteca MQTT solo confirma la escritura en el socket, el nodo ya las había eliminado del respaldo. Con un lote por segundo, los cortes con 80 y 120 muestras pendientes no perdieron datos. En un corte de 179~s se llenó el buffer de 120 posiciones y se descartaron, de forma contabilizada, las 61 muestras más antiguas, como establece el diseño.
+
+En la hora de operación continua no hubo reinicios, la placa permaneció conectada (RSSI entre $-$32 y $-$78~dBm), ninguna tarea superó el \ResPilaMaxPct~\% de su pila (Fig.~\ref{fig:pilas}), el heap libre nunca bajó de \ResHeapMinKB~KB y solo se descartaron 2 de 1800 lecturas del DHT11. No hubo pérdidas en la cola de telemetría (\ResPerdidasCola) ni fallos al tomar mutex (\ResFallosMutex). En las pruebas funcionales, la bomba encendió bajo el umbral del 35~\% y se apagó sobre el 40~\%, la falla del actuador se declaró entre 3,0 y 3,1~s después de desconectar el LED y se limpió al reconectarlo, y el umbral se conservó tras un reinicio.
+
+\begin{figure}[t]
+\centering
+\figura{pilas.png}{0.7\columnwidth}
+\caption{Uso máximo de la pila de cada tarea; la línea discontinua marca el límite de 75~\%.}
+\label{fig:pilas}
+\end{figure}
+
+% =====================================================================
+\section{Conclusiones y trabajo futuro}
+Se diseñó e implementó un nodo de riego \emph{edge-to-cloud} que toma la decisión de riego localmente y se integra en ambos sentidos con ThingsBoard. La asignación de prioridades fijas, la comunicación por colas y la protección de recursos con mutex mantuvieron el jitter de la tarea crítica por debajo de 1~ms en el 99,8~\% de las activaciones, en un procesador de un solo núcleo compartido con la pila de red. El mecanismo de almacenamiento y reenvío, con un reenvío espaciado, evitó la pérdida de telemetría en cortes de hasta 2~min.
+
+Las pruebas dejaron tres lecciones. Primero, con un solo núcleo las tareas de red del sistema tienen prioridad sobre la aplicación, y durante las transiciones del Wi-Fi retrasaron a la tarea crítica hasta 30,7~ms; una ESP32 de doble núcleo permitiría separarlas. Segundo, las bibliotecas que desactivan las interrupciones sin un límite de tiempo pueden comprometer todo el sistema ante un fallo del sensor. Tercero, la confirmación de una publicación MQTT con QoS~0 no garantiza su almacenamiento en el servidor, por lo que el reenvío debe respetar los límites de la plataforma.
+
+Para escalar el prototipo a una instalación real se identifican estos pasos: sustituir el potenciómetro por un sensor capacitivo de humedad y el LED por una electroválvula con medición de caudal; usar QoS~1 para que el servidor confirme cada publicación antes de eliminarla del respaldo; cifrar la comunicación con MQTT sobre TLS; agregar actualización remota del firmware y modos de bajo consumo, o LoRaWAN donde no haya cobertura Wi-Fi; y, para muchos nodos, una instancia propia de ThingsBoard en lugar del plan gratuito.
+
+\section*{Declaración de uso de IA}
+Se utilizó Claude (Anthropic) como apoyo en la revisión técnica del diseño, la redacción del código, el análisis de las mediciones y la redacción de este artículo. Los autores revisaron, probaron y son responsables de todo el contenido.
+
+% =====================================================================
+\begin{thebibliography}{99}
+\bibitem{fao-corredor} FAO, ``Necesidad e importancia del riego en el corredor seco.'' [En línea]. Disponible: \url{https://www.fao.org/docrep/pdf/011/aj470s/aj470s01.pdf}
+\bibitem{gwp-agenda} GWP Centroamérica, \emph{Agenda del Agua Costa Rica 2013--2030}. [En línea]. Disponible: \url{https://www.gwp.org/globalassets/global/gwp-cam_files/documento_de_posicionamiento_agenda_del_agua_nov_20121.pdf}
+\bibitem{onu-ods6} Naciones Unidas, ``Objetivo 6: Agua limpia y saneamiento.'' [En línea]. Disponible: \url{https://sdgs.un.org/goals/goal6}
+\bibitem{shi-edge} W. Shi, J. Cao, Q. Zhang, Y. Li y L. Xu, ``Edge computing: Vision and challenges,'' \emph{IEEE Internet Things J.}, vol.~3, no.~5, pp.~637--646, 2016.
+\bibitem{garcia-riego} L. García, L. Parra, J. M. Jimenez, J. Lloret y P. Lorenz, ``IoT-based smart irrigation systems: An overview on the recent trends on sensors and IoT systems for irrigation in precision agriculture,'' \emph{Sensors}, vol.~20, no.~4, p.~1042, 2020.
+\bibitem{obaideen-riego} K. Obaideen \emph{et al.}, ``An overview of smart irrigation systems using IoT,'' \emph{Energy Nexus}, vol.~7, p.~100124, 2022.
+\bibitem{gutierrez-riego} J. Gutiérrez, J. F. Villa-Medina, A. Nieto-Garibay y M. Á. Porta-Gándara, ``Automated irrigation system using a wireless sensor network and GPRS module,'' \emph{IEEE Trans. Instrum. Meas.}, vol.~63, no.~1, pp.~166--176, 2014.
+\bibitem{alfuqaha-iot} A. Al-Fuqaha, M. Guizani, M. Mohammadi, M. Aledhari y M. Ayyash, ``Internet of Things: A survey on enabling technologies, protocols, and applications,'' \emph{IEEE Commun. Surveys Tuts.}, vol.~17, no.~4, pp.~2347--2376, 2015.
+\bibitem{mqtt311} OASIS, \emph{MQTT Version 3.1.1}, OASIS Standard, 2014.
+\bibitem{liu-layland} C. L. Liu y J. W. Layland, ``Scheduling algorithms for multiprogramming in a hard-real-time environment,'' \emph{J. ACM}, vol.~20, no.~1, pp.~46--61, 1973.
+\bibitem{joseph-pandya} M. Joseph y P. Pandya, ``Finding response times in a real-time system,'' \emph{Comput. J.}, vol.~29, no.~5, pp.~390--395, 1986.
+\bibitem{audsley} N. Audsley, A. Burns, M. Richardson, K. Tindell y A. J. Wellings, ``Applying new scheduling theory to static priority pre-emptive scheduling,'' \emph{Softw. Eng. J.}, vol.~8, no.~5, pp.~284--292, 1993.
+\bibitem{freertos} R. Barry, \emph{Mastering the FreeRTOS Real Time Kernel: A Hands-On Tutorial Guide}. Real Time Engineers Ltd., 2016.
+\bibitem{esp32c3} Espressif Systems, \emph{ESP32-C3 Series Datasheet}. [En línea]. Disponible: \url{https://www.espressif.com/sites/default/files/documentation/esp32-c3_datasheet_en.pdf}
+\bibitem{tb-mqtt} ThingsBoard, ``MQTT Device API.'' [En línea]. Disponible: \url{https://thingsboard.io/docs/reference/mqtt-api/}
+\end{thebibliography}
+
+\end{document}
